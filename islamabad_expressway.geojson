@@ -1,0 +1,2929 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-07T19:48:39Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "way/5191342",
+      "properties": {
+        "@id": "way/5191342",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1312335,
+            33.6056916
+          ],
+          [
+            73.1313662,
+            33.6055291
+          ],
+          [
+            73.1325859,
+            33.6039045
+          ],
+          [
+            73.1343959,
+            33.6014755
+          ],
+          [
+            73.1355607,
+            33.5999149
+          ],
+          [
+            73.1357793,
+            33.5996227
+          ],
+          [
+            73.1369618,
+            33.5980421
+          ],
+          [
+            73.1374574,
+            33.5973796
+          ],
+          [
+            73.1377813,
+            33.5969474
+          ],
+          [
+            73.1387318,
+            33.5957626
+          ],
+          [
+            73.1389287,
+            33.5954957
+          ],
+          [
+            73.1390108,
+            33.5953835
+          ],
+          [
+            73.1399777,
+            33.5943201
+          ],
+          [
+            73.1406201,
+            33.5936776
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/6356236",
+      "properties": {
+        "@id": "way/6356236",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "sidewalk": "no",
+        "start_date": "1968",
+        "surface": "asphalt",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1303971,
+            33.606578
+          ],
+          [
+            73.1292736,
+            33.6081068
+          ],
+          [
+            73.1286329,
+            33.608931
+          ],
+          [
+            73.1259344,
+            33.6125597
+          ],
+          [
+            73.1258054,
+            33.6127309
+          ],
+          [
+            73.1245453,
+            33.6144452
+          ],
+          [
+            73.1201972,
+            33.6202128
+          ],
+          [
+            73.1198558,
+            33.6206509
+          ],
+          [
+            73.1152241,
+            33.626813
+          ],
+          [
+            73.1147545,
+            33.6274475
+          ],
+          [
+            73.1144017,
+            33.6279659
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/8514766",
+      "properties": {
+        "@id": "way/8514766",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1310098,
+            33.6059938
+          ],
+          [
+            73.1310901,
+            33.6058969
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/8514767",
+      "properties": {
+        "@id": "way/8514767",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1310901,
+            33.6058969
+          ],
+          [
+            73.1312335,
+            33.6056916
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/8891351",
+      "properties": {
+        "@id": "way/8891351",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "5",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.0647741,
+            33.6944737
+          ],
+          [
+            73.0650248,
+            33.6941326
+          ],
+          [
+            73.065109,
+            33.6940181
+          ],
+          [
+            73.0653109,
+            33.6937899
+          ],
+          [
+            73.0656731,
+            33.6933299
+          ],
+          [
+            73.0670313,
+            33.6915427
+          ],
+          [
+            73.0673293,
+            33.6911447
+          ],
+          [
+            73.0687996,
+            33.6892175
+          ],
+          [
+            73.0701923,
+            33.6873409
+          ],
+          [
+            73.0716584,
+            33.6853039
+          ],
+          [
+            73.0725267,
+            33.684176
+          ],
+          [
+            73.0728479,
+            33.6837441
+          ],
+          [
+            73.074718,
+            33.6812919
+          ],
+          [
+            73.0749116,
+            33.6810316
+          ],
+          [
+            73.0750238,
+            33.6808808
+          ],
+          [
+            73.0757308,
+            33.6799302
+          ],
+          [
+            73.0760688,
+            33.6794757
+          ],
+          [
+            73.0761411,
+            33.6793786
+          ],
+          [
+            73.0762149,
+            33.6792793
+          ],
+          [
+            73.0762404,
+            33.6792527
+          ],
+          [
+            73.0765092,
+            33.6788957
+          ],
+          [
+            73.0768718,
+            33.6784169
+          ],
+          [
+            73.0770189,
+            33.6782226
+          ],
+          [
+            73.0770953,
+            33.6781217
+          ],
+          [
+            73.0773606,
+            33.6777713
+          ],
+          [
+            73.0777822,
+            33.6772133
+          ],
+          [
+            73.0784614,
+            33.6763159
+          ],
+          [
+            73.0786214,
+            33.6760873
+          ],
+          [
+            73.0796348,
+            33.6746689
+          ],
+          [
+            73.0797305,
+            33.674535
+          ],
+          [
+            73.0803926,
+            33.6736645
+          ],
+          [
+            73.0809149,
+            33.6729779
+          ],
+          [
+            73.0809886,
+            33.6728776
+          ],
+          [
+            73.0825589,
+            33.6707403
+          ],
+          [
+            73.0827307,
+            33.6705119
+          ],
+          [
+            73.0847829,
+            33.6677752
+          ],
+          [
+            73.0851893,
+            33.6672562
+          ],
+          [
+            73.0862501,
+            33.6659199
+          ],
+          [
+            73.0865505,
+            33.6655341
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/8892180",
+      "properties": {
+        "@id": "way/8892180",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "damage:reconstruction": "inprocess",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "sidewalk": "no",
+        "start_date": "1968",
+        "surface": "asphalt",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1794546,
+            33.522062
+          ],
+          [
+            73.1796595,
+            33.5236989
+          ],
+          [
+            73.1797679,
+            33.5244199
+          ],
+          [
+            73.1798932,
+            33.5252116
+          ],
+          [
+            73.1798998,
+            33.5252652
+          ],
+          [
+            73.1799534,
+            33.5257009
+          ],
+          [
+            73.179996,
+            33.5260473
+          ],
+          [
+            73.1800366,
+            33.5263771
+          ],
+          [
+            73.1800417,
+            33.526419
+          ],
+          [
+            73.1802285,
+            33.5279372
+          ],
+          [
+            73.1803381,
+            33.5288282
+          ],
+          [
+            73.1803564,
+            33.5289763
+          ],
+          [
+            73.1806057,
+            33.5310223
+          ],
+          [
+            73.1807353,
+            33.5320845
+          ],
+          [
+            73.1808944,
+            33.5332614
+          ],
+          [
+            73.1809332,
+            33.5336179
+          ],
+          [
+            73.1809905,
+            33.534118
+          ],
+          [
+            73.1810233,
+            33.5344494
+          ],
+          [
+            73.1810431,
+            33.5347797
+          ],
+          [
+            73.1810566,
+            33.5350396
+          ],
+          [
+            73.1810523,
+            33.535595
+          ],
+          [
+            73.1810311,
+            33.5361169
+          ],
+          [
+            73.180986,
+            33.5365125
+          ],
+          [
+            73.1808737,
+            33.5371485
+          ],
+          [
+            73.18076,
+            33.5376412
+          ],
+          [
+            73.1806062,
+            33.538219
+          ],
+          [
+            73.1805486,
+            33.5384226
+          ],
+          [
+            73.180371,
+            33.5389143
+          ],
+          [
+            73.180265,
+            33.5391791
+          ],
+          [
+            73.1801462,
+            33.5394456
+          ],
+          [
+            73.1800409,
+            33.5396841
+          ],
+          [
+            73.179873,
+            33.540037
+          ],
+          [
+            73.1797582,
+            33.5402879
+          ],
+          [
+            73.1793504,
+            33.5409854
+          ],
+          [
+            73.1791649,
+            33.5412752
+          ],
+          [
+            73.1790621,
+            33.5413761
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/19663241",
+      "properties": {
+        "@id": "way/19663241",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "sidewalk": "no",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1307532,
+            33.606074
+          ],
+          [
+            73.1303971,
+            33.606578
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/19910433",
+      "properties": {
+        "@id": "way/19910433",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "5",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.0869593,
+            33.6646494
+          ],
+          [
+            73.0867994,
+            33.664784
+          ],
+          [
+            73.0866359,
+            33.6650041
+          ],
+          [
+            73.0865758,
+            33.665097
+          ],
+          [
+            73.0847623,
+            33.6675016
+          ],
+          [
+            73.0828479,
+            33.6700825
+          ],
+          [
+            73.0802501,
+            33.6735189
+          ],
+          [
+            73.078345,
+            33.676033
+          ],
+          [
+            73.0781602,
+            33.6762877
+          ],
+          [
+            73.0770341,
+            33.6777517
+          ],
+          [
+            73.0769037,
+            33.6779232
+          ],
+          [
+            73.0768383,
+            33.6780167
+          ],
+          [
+            73.0767299,
+            33.6781633
+          ],
+          [
+            73.0764368,
+            33.6785892
+          ],
+          [
+            73.0762719,
+            33.6787815
+          ],
+          [
+            73.0761061,
+            33.6790019
+          ],
+          [
+            73.0760233,
+            33.6791246
+          ],
+          [
+            73.0758584,
+            33.6793011
+          ],
+          [
+            73.0754056,
+            33.6799887
+          ],
+          [
+            73.0747388,
+            33.6808458
+          ],
+          [
+            73.0744521,
+            33.681218
+          ],
+          [
+            73.0714954,
+            33.6851825
+          ],
+          [
+            73.0690063,
+            33.6885463
+          ],
+          [
+            73.0676845,
+            33.6902746
+          ],
+          [
+            73.0656578,
+            33.6929758
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/19910482",
+      "properties": {
+        "@id": "way/19910482",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "5",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "sidewalk": "no",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.0898121,
+            33.6611153
+          ],
+          [
+            73.0900042,
+            33.6608518
+          ],
+          [
+            73.0909563,
+            33.6595676
+          ],
+          [
+            73.0921166,
+            33.6580207
+          ],
+          [
+            73.0930865,
+            33.6567133
+          ],
+          [
+            73.0931723,
+            33.656599
+          ],
+          [
+            73.0947602,
+            33.6545343
+          ],
+          [
+            73.0957583,
+            33.6531655
+          ],
+          [
+            73.0959423,
+            33.6529443
+          ],
+          [
+            73.0960465,
+            33.6528084
+          ],
+          [
+            73.0966937,
+            33.6519745
+          ],
+          [
+            73.0968203,
+            33.6518115
+          ],
+          [
+            73.0977249,
+            33.6505844
+          ],
+          [
+            73.0979615,
+            33.6502634
+          ],
+          [
+            73.0979789,
+            33.6502406
+          ],
+          [
+            73.0986745,
+            33.6493255
+          ],
+          [
+            73.0991939,
+            33.648653
+          ],
+          [
+            73.1005956,
+            33.6467667
+          ],
+          [
+            73.1010083,
+            33.6461631
+          ],
+          [
+            73.1016134,
+            33.6452783
+          ],
+          [
+            73.1030596,
+            33.6434134
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/19910505",
+      "properties": {
+        "@id": "way/19910505",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxheight:signed": "no",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "sidewalk": "no",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1030596,
+            33.6434134
+          ],
+          [
+            73.1033515,
+            33.6430161
+          ],
+          [
+            73.1034176,
+            33.6429175
+          ],
+          [
+            73.1034605,
+            33.6428561
+          ],
+          [
+            73.1038726,
+            33.6422564
+          ],
+          [
+            73.1039776,
+            33.6421147
+          ],
+          [
+            73.1042054,
+            33.6418271
+          ],
+          [
+            73.1057847,
+            33.6397263
+          ],
+          [
+            73.1068233,
+            33.6383471
+          ],
+          [
+            73.1080678,
+            33.636675
+          ],
+          [
+            73.1090892,
+            33.6353173
+          ],
+          [
+            73.1100763,
+            33.6340095
+          ],
+          [
+            73.1128829,
+            33.6302577
+          ],
+          [
+            73.1134412,
+            33.6295106
+          ],
+          [
+            73.1142679,
+            33.6284043
+          ],
+          [
+            73.1146912,
+            33.6278388
+          ],
+          [
+            73.1152567,
+            33.6270833
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/19910523",
+      "properties": {
+        "@id": "way/19910523",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "sidewalk": "no",
+        "start_date": "1968",
+        "surface": "asphalt",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1152567,
+            33.6270833
+          ],
+          [
+            73.1166086,
+            33.6252889
+          ],
+          [
+            73.1178354,
+            33.6236398
+          ],
+          [
+            73.1192516,
+            33.6217449
+          ],
+          [
+            73.1202115,
+            33.620478
+          ],
+          [
+            73.1206163,
+            33.6199438
+          ],
+          [
+            73.1217541,
+            33.618449
+          ],
+          [
+            73.1219982,
+            33.6181284
+          ],
+          [
+            73.1235088,
+            33.6160492
+          ],
+          [
+            73.1246846,
+            33.6144767
+          ],
+          [
+            73.1260322,
+            33.6126969
+          ],
+          [
+            73.1260822,
+            33.6126292
+          ],
+          [
+            73.1272681,
+            33.6110243
+          ],
+          [
+            73.1284354,
+            33.6094374
+          ],
+          [
+            73.1287138,
+            33.6090954
+          ],
+          [
+            73.1295222,
+            33.6080302
+          ],
+          [
+            73.1297771,
+            33.607682
+          ],
+          [
+            73.1305044,
+            33.6067009
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/19910549",
+      "properties": {
+        "@id": "way/19910549",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "5",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "sidewalk": "no",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1144017,
+            33.6279659
+          ],
+          [
+            73.1137602,
+            33.6288054
+          ],
+          [
+            73.1136503,
+            33.6289636
+          ],
+          [
+            73.1132737,
+            33.6295059
+          ],
+          [
+            73.1128743,
+            33.6299971
+          ],
+          [
+            73.1125886,
+            33.6303722
+          ],
+          [
+            73.1125273,
+            33.6304552
+          ],
+          [
+            73.1108882,
+            33.6326737
+          ],
+          [
+            73.1103431,
+            33.6334083
+          ],
+          [
+            73.108108,
+            33.6364202
+          ],
+          [
+            73.1070838,
+            33.6377169
+          ],
+          [
+            73.1034811,
+            33.6425251
+          ],
+          [
+            73.1033926,
+            33.6426378
+          ],
+          [
+            73.1031309,
+            33.6429899
+          ],
+          [
+            73.1011203,
+            33.6456425
+          ],
+          [
+            73.1006157,
+            33.6463285
+          ],
+          [
+            73.0984761,
+            33.6492373
+          ],
+          [
+            73.0978055,
+            33.6501546
+          ],
+          [
+            73.0976321,
+            33.6503847
+          ],
+          [
+            73.0973581,
+            33.6507572
+          ],
+          [
+            73.0968624,
+            33.651384
+          ],
+          [
+            73.0959435,
+            33.6525458
+          ],
+          [
+            73.0950125,
+            33.6537535
+          ],
+          [
+            73.0937891,
+            33.6554258
+          ],
+          [
+            73.092865,
+            33.6566701
+          ],
+          [
+            73.0922803,
+            33.6574626
+          ],
+          [
+            73.0901747,
+            33.6602938
+          ],
+          [
+            73.0900712,
+            33.6604331
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/23013222",
+      "properties": {
+        "@id": "way/23013222",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "bridge": "yes",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "layer": "1",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1773161,
+            33.5437028
+          ],
+          [
+            73.17482,
+            33.5471396
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/23013223",
+      "properties": {
+        "@id": "way/23013223",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1688453,
+            33.5550899
+          ],
+          [
+            73.1685399,
+            33.555501
+          ],
+          [
+            73.1680454,
+            33.5561594
+          ],
+          [
+            73.1677947,
+            33.5564905
+          ],
+          [
+            73.1674956,
+            33.5568903
+          ],
+          [
+            73.1671979,
+            33.5572882
+          ],
+          [
+            73.1668936,
+            33.5576747
+          ],
+          [
+            73.1649811,
+            33.5602918
+          ],
+          [
+            73.1645751,
+            33.5608162
+          ],
+          [
+            73.1637684,
+            33.5618452
+          ],
+          [
+            73.1629228,
+            33.5629283
+          ],
+          [
+            73.1626635,
+            33.5632789
+          ],
+          [
+            73.1623598,
+            33.5637351
+          ],
+          [
+            73.1618813,
+            33.5643787
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/23013822",
+      "properties": {
+        "@id": "way/23013822",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1522255,
+            33.5776393
+          ],
+          [
+            73.1529722,
+            33.5766365
+          ],
+          [
+            73.1535091,
+            33.5759155
+          ],
+          [
+            73.1540362,
+            33.5752075
+          ],
+          [
+            73.1554796,
+            33.5732689
+          ],
+          [
+            73.1570797,
+            33.5711199
+          ],
+          [
+            73.1572042,
+            33.5709553
+          ],
+          [
+            73.1572729,
+            33.5708641
+          ],
+          [
+            73.1577909,
+            33.5701954
+          ],
+          [
+            73.1579553,
+            33.5699841
+          ],
+          [
+            73.1587027,
+            33.5689675
+          ],
+          [
+            73.1589057,
+            33.5686675
+          ],
+          [
+            73.159126,
+            33.5683737
+          ],
+          [
+            73.1598306,
+            33.5674258
+          ],
+          [
+            73.160224,
+            33.5668977
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/23013823",
+      "properties": {
+        "@id": "way/23013823",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "bridge": "yes",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "layer": "1",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1516504,
+            33.5784474
+          ],
+          [
+            73.1522255,
+            33.5776393
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/23013824",
+      "properties": {
+        "@id": "way/23013824",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "bridge": "yes",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "layer": "1",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1519299,
+            33.5777421
+          ],
+          [
+            73.151265,
+            33.5785463
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/23013825",
+      "properties": {
+        "@id": "way/23013825",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.151265,
+            33.5785463
+          ],
+          [
+            73.1506997,
+            33.5792702
+          ],
+          [
+            73.1489181,
+            33.5816958
+          ],
+          [
+            73.1485122,
+            33.5822347
+          ],
+          [
+            73.1478945,
+            33.5830922
+          ],
+          [
+            73.1472871,
+            33.5838907
+          ],
+          [
+            73.1466902,
+            33.5846755
+          ],
+          [
+            73.1461222,
+            33.5854185
+          ],
+          [
+            73.1455544,
+            33.5861689
+          ],
+          [
+            73.1454789,
+            33.5862681
+          ],
+          [
+            73.1453196,
+            33.5864958
+          ],
+          [
+            73.1450418,
+            33.5868572
+          ],
+          [
+            73.1446184,
+            33.5874221
+          ],
+          [
+            73.1436621,
+            33.5887102
+          ],
+          [
+            73.1429532,
+            33.5897308
+          ],
+          [
+            73.1423998,
+            33.5906077
+          ],
+          [
+            73.1414017,
+            33.5923045
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/23013839",
+      "properties": {
+        "@id": "way/23013839",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1621183,
+            33.5643849
+          ],
+          [
+            73.1625114,
+            33.5638466
+          ],
+          [
+            73.1626905,
+            33.5636262
+          ],
+          [
+            73.163474,
+            33.5625645
+          ],
+          [
+            73.1635482,
+            33.5624606
+          ],
+          [
+            73.1638655,
+            33.5620445
+          ],
+          [
+            73.1646688,
+            33.5610083
+          ],
+          [
+            73.1651637,
+            33.5603579
+          ],
+          [
+            73.1661057,
+            33.5590877
+          ],
+          [
+            73.166431,
+            33.558678
+          ],
+          [
+            73.1667816,
+            33.5581945
+          ],
+          [
+            73.1672005,
+            33.5576298
+          ],
+          [
+            73.1678632,
+            33.5567363
+          ],
+          [
+            73.1682741,
+            33.5561824
+          ],
+          [
+            73.1687759,
+            33.5555163
+          ],
+          [
+            73.1690412,
+            33.5551709
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/23013841",
+      "properties": {
+        "@id": "way/23013841",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "bridge": "yes",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "layer": "1",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1613998,
+            33.5650502
+          ],
+          [
+            73.1610129,
+            33.565583
+          ],
+          [
+            73.1601862,
+            33.5666454
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/23013842",
+      "properties": {
+        "@id": "way/23013842",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1599304,
+            33.5669828
+          ],
+          [
+            73.1596927,
+            33.5672848
+          ],
+          [
+            73.1588513,
+            33.5683539
+          ],
+          [
+            73.1586744,
+            33.5685881
+          ],
+          [
+            73.1584916,
+            33.568854
+          ],
+          [
+            73.1580978,
+            33.5694266
+          ],
+          [
+            73.1578905,
+            33.5697283
+          ],
+          [
+            73.1569123,
+            33.5710502
+          ],
+          [
+            73.156874,
+            33.5711021
+          ],
+          [
+            73.1553279,
+            33.5731951
+          ],
+          [
+            73.1537503,
+            33.5753131
+          ],
+          [
+            73.1536714,
+            33.5754168
+          ],
+          [
+            73.1530378,
+            33.5762635
+          ],
+          [
+            73.1528297,
+            33.5765511
+          ],
+          [
+            73.1525522,
+            33.5769104
+          ],
+          [
+            73.1521641,
+            33.577417
+          ],
+          [
+            73.1521219,
+            33.5774855
+          ],
+          [
+            73.1519299,
+            33.5777421
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/23013854",
+      "properties": {
+        "@id": "way/23013854",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1404639,
+            33.593568
+          ],
+          [
+            73.1402412,
+            33.5937724
+          ],
+          [
+            73.1401384,
+            33.5938701
+          ],
+          [
+            73.1400735,
+            33.5939087
+          ],
+          [
+            73.1391563,
+            33.5948258
+          ],
+          [
+            73.1383517,
+            33.5959078
+          ],
+          [
+            73.1381605,
+            33.5961634
+          ],
+          [
+            73.1378426,
+            33.5965815
+          ],
+          [
+            73.1376367,
+            33.5968523
+          ],
+          [
+            73.1356958,
+            33.5994048
+          ],
+          [
+            73.1350702,
+            33.600189
+          ],
+          [
+            73.1341598,
+            33.6014243
+          ],
+          [
+            73.1338089,
+            33.6019124
+          ],
+          [
+            73.1334533,
+            33.6023738
+          ],
+          [
+            73.1329271,
+            33.6031191
+          ],
+          [
+            73.1327946,
+            33.6033002
+          ],
+          [
+            73.1317498,
+            33.6046777
+          ],
+          [
+            73.1314471,
+            33.6050913
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/23013855",
+      "properties": {
+        "@id": "way/23013855",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "bridge": "yes",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "layer": "1",
+        "maxspeed": "100",
+        "maxweight:signed": "no",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1406201,
+            33.5936776
+          ],
+          [
+            73.1415999,
+            33.5924298
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/23013856",
+      "properties": {
+        "@id": "way/23013856",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1415999,
+            33.5924298
+          ],
+          [
+            73.1425867,
+            33.5906518
+          ],
+          [
+            73.1431317,
+            33.5898131
+          ],
+          [
+            73.1437772,
+            33.5889225
+          ],
+          [
+            73.1455862,
+            33.5865526
+          ],
+          [
+            73.1459681,
+            33.58604
+          ],
+          [
+            73.1460797,
+            33.5858972
+          ],
+          [
+            73.1464052,
+            33.5854482
+          ],
+          [
+            73.1469832,
+            33.5846653
+          ],
+          [
+            73.1487439,
+            33.5822976
+          ],
+          [
+            73.1491127,
+            33.5818129
+          ],
+          [
+            73.1494786,
+            33.5813343
+          ],
+          [
+            73.1499305,
+            33.5807432
+          ],
+          [
+            73.15047,
+            33.580023
+          ],
+          [
+            73.1505182,
+            33.5799587
+          ],
+          [
+            73.1509386,
+            33.5793965
+          ],
+          [
+            73.1516504,
+            33.5784474
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/23013857",
+      "properties": {
+        "@id": "way/23013857",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "bridge": "yes",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "layer": "1",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1414017,
+            33.5923045
+          ],
+          [
+            73.1404639,
+            33.593568
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/25758530",
+      "properties": {
+        "@id": "way/25758530",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "bridge": "yes",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "layer": "1",
+        "maxspeed": "100",
+        "maxweight:signed": "no",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1749566,
+            33.5471766
+          ],
+          [
+            73.1776002,
+            33.5437608
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/386638848",
+      "properties": {
+        "@id": "way/386638848",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "bridge": "yes",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "layer": "1",
+        "maxspeed": "100",
+        "maxweight:signed": "no",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1606717,
+            33.5662976
+          ],
+          [
+            73.1616034,
+            33.5650682
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1164110036",
+      "properties": {
+        "@id": "way/1164110036",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "5",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.0656578,
+            33.6929758
+          ],
+          [
+            73.0651655,
+            33.6936403
+          ],
+          [
+            73.0645801,
+            33.6943734
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1164110047",
+      "properties": {
+        "@id": "way/1164110047",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1314471,
+            33.6050913
+          ],
+          [
+            73.1313792,
+            33.6051802
+          ],
+          [
+            73.1308804,
+            33.6058995
+          ],
+          [
+            73.1308202,
+            33.6059792
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1164110049",
+      "properties": {
+        "@id": "way/1164110049",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "surface": "asphalt",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1305044,
+            33.6067009
+          ],
+          [
+            73.1309643,
+            33.60606
+          ],
+          [
+            73.1310098,
+            33.6059938
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1287461589",
+      "properties": {
+        "@id": "way/1287461589",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1616034,
+            33.5650682
+          ],
+          [
+            73.1621183,
+            33.5643849
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1287461590",
+      "properties": {
+        "@id": "way/1287461590",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.160224,
+            33.5668977
+          ],
+          [
+            73.1606717,
+            33.5662976
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1287461591",
+      "properties": {
+        "@id": "way/1287461591",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1601862,
+            33.5666454
+          ],
+          [
+            73.1599304,
+            33.5669828
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1287461592",
+      "properties": {
+        "@id": "way/1287461592",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1618813,
+            33.5643787
+          ],
+          [
+            73.1613998,
+            33.5650502
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341598805",
+      "properties": {
+        "@id": "way/1341598805",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.170941,
+            33.5526196
+          ],
+          [
+            73.171327,
+            33.5520941
+          ],
+          [
+            73.1717325,
+            33.5515322
+          ],
+          [
+            73.1722467,
+            33.5508593
+          ],
+          [
+            73.1729533,
+            33.5499178
+          ],
+          [
+            73.1749566,
+            33.5471766
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341598806",
+      "properties": {
+        "@id": "way/1341598806",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "embankment": "yes",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1690412,
+            33.5551709
+          ],
+          [
+            73.170941,
+            33.5526196
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341598807",
+      "properties": {
+        "@id": "way/1341598807",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "embankment": "yes",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1707501,
+            33.5525342
+          ],
+          [
+            73.1688453,
+            33.5550899
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1341598808",
+      "properties": {
+        "@id": "way/1341598808",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.17482,
+            33.5471396
+          ],
+          [
+            73.1745364,
+            33.5475275
+          ],
+          [
+            73.1727915,
+            33.5498371
+          ],
+          [
+            73.1721245,
+            33.5507126
+          ],
+          [
+            73.1716707,
+            33.5513084
+          ],
+          [
+            73.1713901,
+            33.5516768
+          ],
+          [
+            73.1713038,
+            33.5517914
+          ],
+          [
+            73.1711644,
+            33.5519686
+          ],
+          [
+            73.1707501,
+            33.5525342
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1493279476",
+      "properties": {
+        "@id": "way/1493279476",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "damage:reconstruction": "inprocess",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "sidewalk": "no",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.179826,
+            33.5405525
+          ],
+          [
+            73.1799771,
+            33.540233
+          ],
+          [
+            73.1801428,
+            33.539899
+          ],
+          [
+            73.1803395,
+            33.5394408
+          ],
+          [
+            73.1806853,
+            33.5385406
+          ],
+          [
+            73.1808919,
+            33.5379122
+          ],
+          [
+            73.1810321,
+            33.5374028
+          ],
+          [
+            73.1811656,
+            33.5366962
+          ],
+          [
+            73.1812208,
+            33.5362543
+          ],
+          [
+            73.18126,
+            33.5356501
+          ],
+          [
+            73.181264,
+            33.5350718
+          ],
+          [
+            73.1812422,
+            33.5345063
+          ],
+          [
+            73.1812014,
+            33.534
+          ],
+          [
+            73.181157,
+            33.5336136
+          ],
+          [
+            73.1811047,
+            33.5332598
+          ],
+          [
+            73.1810355,
+            33.5328151
+          ],
+          [
+            73.1809072,
+            33.5318915
+          ],
+          [
+            73.1808219,
+            33.531075
+          ],
+          [
+            73.1806452,
+            33.5295825
+          ],
+          [
+            73.180529,
+            33.5286038
+          ],
+          [
+            73.1803552,
+            33.5274184
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1493279477",
+      "properties": {
+        "@id": "way/1493279477",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "damage:reconstruction": "inprocess",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1776002,
+            33.5437608
+          ],
+          [
+            73.1783766,
+            33.5427111
+          ],
+          [
+            73.1785893,
+            33.5424157
+          ],
+          [
+            73.1788203,
+            33.542095
+          ],
+          [
+            73.1790973,
+            33.5417104
+          ],
+          [
+            73.1792593,
+            33.5414677
+          ],
+          [
+            73.1795886,
+            33.540974
+          ],
+          [
+            73.179826,
+            33.5405525
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1493279479",
+      "properties": {
+        "@id": "way/1493279479",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "damage:reconstruction": "inprocess",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "surface": "asphalt",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1790621,
+            33.5413761
+          ],
+          [
+            73.1788473,
+            33.5416659
+          ],
+          [
+            73.1786377,
+            33.541957
+          ],
+          [
+            73.1782985,
+            33.5424282
+          ],
+          [
+            73.1780973,
+            33.5426865
+          ],
+          [
+            73.1773161,
+            33.5437028
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1494469138",
+      "properties": {
+        "@id": "way/1494469138",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "4",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.1308202,
+            33.6059792
+          ],
+          [
+            73.1307532,
+            33.606074
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1524228845",
+      "properties": {
+        "@id": "way/1524228845",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "5",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.0865505,
+            33.6655341
+          ],
+          [
+            73.0872801,
+            33.6645626
+          ],
+          [
+            73.0876749,
+            33.6639982
+          ],
+          [
+            73.0888636,
+            33.6623286
+          ],
+          [
+            73.0896173,
+            33.6613607
+          ],
+          [
+            73.0898121,
+            33.6611153
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1524228846",
+      "properties": {
+        "@id": "way/1524228846",
+        "alt_name": "Islamabad Highway",
+        "alt_name:en": "Islamabad Highway",
+        "expressway": "yes",
+        "highway": "trunk",
+        "lanes": "5",
+        "maxspeed": "100",
+        "name": "Islamabad Expressway",
+        "name:en": "Islamabad Expressway",
+        "name:ur": "اسلام آباد بزرگراه",
+        "oneway": "yes",
+        "ref": "E2",
+        "start_date": "1968",
+        "wikidata": "Q15983150",
+        "wikipedia": "en:Islamabad Expressway"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.0900712,
+            33.6604331
+          ],
+          [
+            73.0900227,
+            33.6604895
+          ],
+          [
+            73.0899525,
+            33.6605736
+          ],
+          [
+            73.0893747,
+            33.6613512
+          ],
+          [
+            73.088367,
+            33.662792
+          ],
+          [
+            73.0876374,
+            33.6637564
+          ],
+          [
+            73.0872516,
+            33.6642507
+          ],
+          [
+            73.0869593,
+            33.6646494
+          ]
+        ]
+      }
+    }
+  ]
+}

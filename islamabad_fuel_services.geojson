@@ -1,0 +1,4156 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-12-07T16:41:36Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "relation/3188226",
+      "properties": {
+        "@id": "relation/3188226",
+        "amenity": "fuel",
+        "building": "yes",
+        "name": "Shell+CNG",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0929183,
+          33.5585782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/98166308",
+      "properties": {
+        "@id": "node/98166308",
+        "amenity": "fuel",
+        "fuel:cng": "yes",
+        "name": "Caltex Filling Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0944042,
+          33.5846699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/104694747",
+      "properties": {
+        "@id": "node/104694747",
+        "amenity": "fuel",
+        "brand": "پاکستان اسٹیٹ آئل",
+        "brand:en": "Pakistan State Oil",
+        "brand:pa": "ਪਾਕਸਤਾਨ ਸਟੇਟ ਆਇਲ",
+        "brand:pnb": "پاکستان سٹیٹ آئیل",
+        "brand:short:en": "PSO",
+        "brand:ur": "پاکستان اسٹیٹ آئل",
+        "brand:wikidata": "Q2741455",
+        "fuel:cng": "yes",
+        "fuel:diesel": "yes",
+        "fuel:octane_91": "yes",
+        "fuel:octane_98": "yes",
+        "fuel:petrol": "yes",
+        "fuel:super": "yes",
+        "is_in": "Melody Market, G-6, Islamabad",
+        "name": "Pakistan State Oil",
+        "name:en": "Pakistan State Oil",
+        "name:pa": "ਪਾਕਸਤਾਨ ਸਟੇਟ ਆਇਲ",
+        "name:pnb": "پاکستان سٹیٹ آئیل",
+        "name:ur": "پاکستان اسٹیٹ آئل",
+        "self_service": "no",
+        "short_name:en": "PSO"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0833784,
+          33.7172958
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/128511692",
+      "properties": {
+        "@id": "way/128511692",
+        "name": "Car Accessories",
+        "shop": "car_repair",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0541583,
+          33.5978328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/167958014",
+      "properties": {
+        "@id": "way/167958014",
+        "name": "diamond CNG",
+        "shop": "car_repair",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0711734,
+          33.6526103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/231429558",
+      "properties": {
+        "@id": "way/231429558",
+        "amenity": "fuel",
+        "building": "yes",
+        "fuel:cng": "yes",
+        "name": "سی این جی",
+        "name:ar": "غاز طبيعي مضغوط",
+        "name:en": "CNG",
+        "name:etymology": "سی این جی",
+        "name:etymology:wikidata": "Q720050",
+        "name:etymology:wikipedia": "ur:سی این جی",
+        "name:ur": "سی این جی",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0448641,
+          33.5817196
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/234202216",
+      "properties": {
+        "@id": "way/234202216",
+        "amenity": "fuel",
+        "building": "yes",
+        "fuel:cng": "yes",
+        "name": "TK CNG",
+        "name:ar": "غاز طبيعي مضغوط",
+        "name:en": "CNG",
+        "name:etymology": "سی این جی",
+        "name:etymology:wikidata": "Q720050",
+        "name:etymology:wikipedia": "ur:سی این جی",
+        "name:ur": "سی این جی",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0957917,
+          33.5573283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/234202217",
+      "properties": {
+        "@id": "way/234202217",
+        "amenity": "fuel",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0968593,
+          33.5559083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/234202218",
+      "properties": {
+        "@id": "way/234202218",
+        "amenity": "fuel",
+        "building": "yes",
+        "fuel:cng": "yes",
+        "name": "سی این جی",
+        "name:ar": "غاز طبيعي مضغوط",
+        "name:en": "CNG",
+        "name:etymology": "سی این جی",
+        "name:etymology:wikidata": "Q720050",
+        "name:etymology:wikipedia": "ur:سی این جی",
+        "name:ur": "سی این جی",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0964068,
+          33.5565946
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/238291802",
+      "properties": {
+        "@id": "way/238291802",
+        "amenity": "fuel",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0749584,
+          33.5883138
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/243495585",
+      "properties": {
+        "@id": "node/243495585",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Kohistan Road",
+        "amenity": "fuel",
+        "brand": "Caltex",
+        "fuel:cng": "yes",
+        "name": "Total Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.040259,
+          33.7132584
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/243531194",
+      "properties": {
+        "@id": "node/243531194",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "addr:street": "Murree Road",
+        "amenity": "fuel",
+        "fuel:cng": "yes",
+        "name": "Safeway CNG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0619384,
+          33.5991725
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/244393698",
+      "properties": {
+        "@id": "node/244393698",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Hanna Road",
+        "amenity": "fuel",
+        "brand": "پاکستان اسٹیٹ آئل",
+        "brand:ar": "النفط الحكومية الباكستانية",
+        "brand:ks": "پاکستان اسٹیٹ آئل",
+        "brand:ur": "پاکستان اسٹیٹ آئل",
+        "brand:wikidata": "Q2741455",
+        "brand:wikipedia": "ur:پاکستان اسٹیٹ آئل",
+        "brand:wikipedia:ur": "پاکستان اسٹیٹ آئل",
+        "fuel:cng": "yes",
+        "name": "پاکستان اسٹیٹ آئل",
+        "name:ar": "النفط الحكومية الباكستانية",
+        "name:en": "Pakistan State Oil",
+        "name:ks": "پاکستان اسٹیٹ آئل",
+        "name:pnb": "پاکستان سٹیٹ آئل",
+        "name:sd": "پاڪستان اسٽيٽ آئل",
+        "name:ur": "پاکستان اسٹیٹ آئل",
+        "short_name": "پی ایس او",
+        "short_name:ur": "پی ایس او"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0501914,
+          33.6985338
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/248933520",
+      "properties": {
+        "@id": "node/248933520",
+        "amenity": "fuel",
+        "brand": "پاکستان اسٹیٹ آئل",
+        "brand:ar": "النفط الحكومية الباكستانية",
+        "brand:ks": "پاکستان اسٹیٹ آئل",
+        "brand:ur": "پاکستان اسٹیٹ آئل",
+        "brand:wikidata": "Q2741455",
+        "brand:wikipedia": "ur:پاکستان اسٹیٹ آئل",
+        "brand:wikipedia:ur": "پاکستان اسٹیٹ آئل",
+        "name": "پاکستان اسٹیٹ آئل",
+        "name:ar": "النفط الحكومية الباكستانية",
+        "name:en": "Pakistan State Oil",
+        "name:ks": "پاکستان اسٹیٹ آئل",
+        "name:pnb": "پاکستان سٹیٹ آئل",
+        "name:sd": "پاڪستان اسٽيٽ آئل",
+        "name:ur": "پاکستان اسٹیٹ آئل",
+        "short_name": "پی ایس او",
+        "short_name:ur": "پی ایس او"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0739329,
+          33.5871342
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/249166537",
+      "properties": {
+        "@id": "node/249166537",
+        "amenity": "fuel",
+        "brand": "شیل",
+        "brand:ar": "شل",
+        "brand:en": "Shell",
+        "brand:fa": "شل",
+        "brand:ur": "شیل",
+        "brand:wikidata": "Q110716465",
+        "is_in": "Islamabad",
+        "name": "Shell Pump",
+        "name:ar": "شل",
+        "name:en": "Shell",
+        "name:fa": "شل",
+        "name:ur": "شیل"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1048382,
+          33.7086667
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/251616337",
+      "properties": {
+        "@id": "way/251616337",
+        "amenity": "fuel",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.05402,
+          33.5397413
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/251616338",
+      "properties": {
+        "@id": "way/251616338",
+        "amenity": "fuel",
+        "building": "yes",
+        "name": "Diva CNG",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0539693,
+          33.5402558
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/254620873",
+      "properties": {
+        "@id": "node/254620873",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Jinnah Avenue",
+        "amenity": "fuel",
+        "brand": "پاکستان اسٹیٹ آئل",
+        "brand:ar": "النفط الحكومية الباكستانية",
+        "brand:ks": "پاکستان اسٹیٹ آئل",
+        "brand:ur": "پاکستان اسٹیٹ آئل",
+        "brand:wikidata": "Q2741455",
+        "brand:wikipedia": "ur:پاکستان اسٹیٹ آئل",
+        "brand:wikipedia:ur": "پاکستان اسٹیٹ آئل",
+        "name": "پاکستان اسٹیٹ آئل",
+        "name:ar": "النفط الحكومية الباكستانية",
+        "name:en": "Pakistan State Oil",
+        "name:ks": "پاکستان اسٹیٹ آئل",
+        "name:pnb": "پاکستان سٹیٹ آئل",
+        "name:sd": "پاڪستان اسٽيٽ آئل",
+        "name:ur": "پاکستان اسٹیٹ آئل",
+        "short_name": "پی ایس او",
+        "short_name:ur": "پی ایس او"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0734333,
+          33.7196379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/254767279",
+      "properties": {
+        "@id": "node/254767279",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "addr:street": "Murree Road",
+        "amenity": "fuel",
+        "brand": "شیل",
+        "brand:ar": "شل",
+        "brand:ur": "شیل",
+        "brand:wikidata": "Q154950",
+        "brand:wikipedia": "ur:رائل دٹچ شیل",
+        "brand:wikipedia:ar": "رويال داتش شل",
+        "brand:wikipedia:ur": "رائل دٹچ شیل",
+        "name": "شیل",
+        "name:ar": "شل",
+        "name:en": "Shell",
+        "name:fa": "شل",
+        "name:pa": "ਸ਼ੈਲ",
+        "name:ur": "شیل"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0616763,
+          33.598928
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/255558613",
+      "properties": {
+        "@id": "node/255558613",
+        "amenity": "fuel",
+        "brand": "شیل",
+        "brand:ar": "شل",
+        "brand:ur": "شیل",
+        "brand:wikidata": "Q154950",
+        "brand:wikipedia": "ur:رائل دٹچ شیل",
+        "brand:wikipedia:ar": "رويال داتش شل",
+        "brand:wikipedia:ur": "رائل دٹچ شیل",
+        "fuel:diesel": "yes",
+        "fuel:e85": "yes",
+        "fuel:octane_91": "yes",
+        "fuel:octane_95": "yes",
+        "name": "شیل",
+        "name:ar": "شل",
+        "name:en": "Shell",
+        "name:fa": "شل",
+        "name:pa": "ਸ਼ੈਲ",
+        "name:ur": "شیل"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0593357,
+          33.5913516
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/255939381",
+      "properties": {
+        "@id": "node/255939381",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Khayaban-e-Suhrwardy",
+        "amenity": "fuel",
+        "brand": "شیل",
+        "brand:ar": "شل",
+        "brand:ur": "شیل",
+        "brand:wikidata": "Q154950",
+        "brand:wikipedia": "ur:رائل دٹچ شیل",
+        "brand:wikipedia:ar": "رويال داتش شل",
+        "brand:wikipedia:ur": "رائل دٹچ شیل",
+        "name": "شیل",
+        "name:ar": "شل",
+        "name:en": "Shell",
+        "name:fa": "شل",
+        "name:pa": "ਸ਼ੈਲ",
+        "name:ur": "شیل"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0918462,
+          33.7091561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/255951322",
+      "properties": {
+        "@id": "node/255951322",
+        "amenity": "fuel",
+        "fuel:cng": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0654227,
+          33.6078269
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/258738702",
+      "properties": {
+        "@id": "way/258738702",
+        "amenity": "car_wash",
+        "building": "no",
+        "name": "Khan Service Station",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1103624,
+          33.5822708
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/260311071",
+      "properties": {
+        "@id": "way/260311071",
+        "amenity": "fuel",
+        "building": "yes",
+        "check_date": "2026-11-14",
+        "layer": "1",
+        "name": "PSO",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1189298,
+          33.5398426
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/260311072",
+      "properties": {
+        "@id": "way/260311072",
+        "amenity": "fuel",
+        "brand": "طوطال",
+        "brand:ar": "طوطال",
+        "brand:en": "Total",
+        "brand:ur": "ٹوٹل",
+        "brand:wikidata": "Q154037",
+        "brand:wikipedia": "ar:طوطال",
+        "brand:wikipedia:ar": "طوطال",
+        "building": "yes",
+        "name": "ٹوٹل",
+        "name:ar": "طوطال",
+        "name:en": "Total",
+        "name:ur": "ٹوٹل",
+        "operator": "ٹوٹل پارکو",
+        "operator:ar": "طوطال باركو",
+        "operator:en": "Total Parco",
+        "operator:ur": "ٹوٹل پارکو",
+        "operator:website": "https://www.totalparco.com.pk/",
+        "operator:wikidata": "Q85810269",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1075761,
+          33.5428014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/260311073",
+      "properties": {
+        "@id": "way/260311073",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "addr:street": "Grand Trunk Road",
+        "amenity": "fuel",
+        "name": "Attock Petrol Pump (Basit CNG)",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1053584,
+          33.5435654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/260311076",
+      "properties": {
+        "@id": "way/260311076",
+        "amenity": "fuel",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1039842,
+          33.5463367
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/260311078",
+      "properties": {
+        "@id": "way/260311078",
+        "amenity": "fuel",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.10374,
+          33.5467917
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/260311079",
+      "properties": {
+        "@id": "way/260311079",
+        "amenity": "fuel",
+        "brand": "طوطال",
+        "brand:ar": "طوطال",
+        "brand:en": "Total",
+        "brand:ur": "ٹوٹل",
+        "brand:wikidata": "Q154037",
+        "brand:wikipedia": "ar:طوطال",
+        "brand:wikipedia:ar": "طوطال",
+        "building": "yes",
+        "name": "ٹوٹل",
+        "name:ar": "طوطال",
+        "name:en": "Total",
+        "name:ur": "ٹوٹل",
+        "operator": "ٹوٹل پارکو",
+        "operator:ar": "طوطال باركو",
+        "operator:en": "Total Parco",
+        "operator:ur": "ٹوٹل پارکو",
+        "operator:website": "https://www.totalparco.com.pk/",
+        "operator:wikidata": "Q85810269",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1028405,
+          33.548165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/263824917",
+      "properties": {
+        "@id": "way/263824917",
+        "amenity": "fuel",
+        "brand": "شیل",
+        "brand:ar": "شل",
+        "brand:ur": "شیل",
+        "brand:wikidata": "Q154950",
+        "brand:wikipedia": "ur:رائل دٹچ شیل",
+        "brand:wikipedia:ar": "رويال داتش شل",
+        "brand:wikipedia:ur": "رائل دٹچ شیل",
+        "building": "yes",
+        "name": "شیل",
+        "name:ar": "شل",
+        "name:en": "Shell",
+        "name:fa": "شل",
+        "name:pa": "ਸ਼ੈਲ",
+        "name:ur": "شیل",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1108425,
+          33.6878838
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/263922767",
+      "properties": {
+        "@id": "way/263922767",
+        "addr:city": "Tarlai Kalan",
+        "addr:street": "Lehtrar Road",
+        "amenity": "fuel",
+        "building": "yes",
+        "name": "Attock Petrol Pump",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1510995,
+          33.6398016
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/264335718",
+      "properties": {
+        "@id": "way/264335718",
+        "amenity": "fuel",
+        "building": "roof",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0848718,
+          33.6604856
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/264774734",
+      "properties": {
+        "@id": "way/264774734",
+        "addr:street": "Tipu Road",
+        "amenity": "fuel",
+        "building": "yes",
+        "name": "Go fuel station PAF Chowk",
+        "opening_hours": "24/7",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0828465,
+          33.6063124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/266492439",
+      "properties": {
+        "@id": "node/266492439",
+        "amenity": "fuel",
+        "fuel:cng": "yes",
+        "is_in": "I-9, Islamabad"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0526497,
+          33.6594006
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/287736734",
+      "properties": {
+        "@id": "node/287736734",
+        "amenity": "fuel",
+        "name": "PSO Shaheen Petrol Pump"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0998658,
+          33.6051512
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/287736910",
+      "properties": {
+        "@id": "node/287736910",
+        "amenity": "fuel",
+        "name": "Vision CNG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0994147,
+          33.6047954
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/297645624",
+      "properties": {
+        "@id": "node/297645624",
+        "amenity": "fuel",
+        "check_date": "2024-09-05",
+        "fuel:cng": "yes",
+        "is_in": "I-8 Markaz, I-8, Islamabad"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0774919,
+          33.6681216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/305775199",
+      "properties": {
+        "@id": "node/305775199",
+        "amenity": "fuel",
+        "brand": "طوطال",
+        "brand:ar": "طوطال",
+        "brand:en": "Total",
+        "brand:ur": "ٹوٹل",
+        "brand:wikidata": "Q154037",
+        "brand:wikipedia": "ar:طوطال",
+        "brand:wikipedia:ar": "طوطال",
+        "name": "ٹوٹل",
+        "name:ar": "طوطال",
+        "name:en": "Total",
+        "name:ur": "ٹوٹل",
+        "operator": "ٹوٹل پارکو",
+        "operator:ar": "طوطال باركو",
+        "operator:en": "Total Parco",
+        "operator:ur": "ٹوٹل پارکو",
+        "operator:website": "https://www.totalparco.com.pk/",
+        "operator:wikidata": "Q85810269"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0816514,
+          33.6145389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/305775209",
+      "properties": {
+        "@id": "node/305775209",
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0754823,
+          33.6259924
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/309046504",
+      "properties": {
+        "@id": "way/309046504",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "addr:street": "Eastridge Road",
+        "building": "yes",
+        "name": "Tahir Auto Workshop",
+        "opening_hours": "0930-1930",
+        "phone": "03335120845",
+        "shop": "car_repair",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1020118,
+          33.5592319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/317751582",
+      "properties": {
+        "@id": "node/317751582",
+        "amenity": "fuel",
+        "created_by": "Potlatch 0.10f",
+        "name": "Raja jee CNG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0926532,
+          33.6376597
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/370863479",
+      "properties": {
+        "@id": "node/370863479",
+        "amenity": "fuel",
+        "brand": "شیل",
+        "brand:ar": "شل",
+        "brand:ur": "شیل",
+        "brand:wikidata": "Q154950",
+        "brand:wikipedia": "ur:رائل دٹچ شیل",
+        "brand:wikipedia:ar": "رويال داتش شل",
+        "brand:wikipedia:ur": "رائل دٹچ شیل",
+        "building": "yes",
+        "name": "شیل",
+        "name:ar": "شل",
+        "name:en": "Shell",
+        "name:fa": "شل",
+        "name:pa": "ਸ਼ੈਲ",
+        "name:ur": "شیل"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0944253,
+          33.5850007
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/620617480",
+      "properties": {
+        "@id": "way/620617480",
+        "amenity": "car_wash",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0995231,
+          33.5401565
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/627584819",
+      "properties": {
+        "@id": "way/627584819",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "addr:street": "Gawal mandi",
+        "building": "garage",
+        "name": "Irfan Autos and Workshop",
+        "name:ur": "عرفان آٹوز اور ورکشاپ",
+        "opening_hours": "Mo-Fr 09:00-17:00",
+        "payment:cash": "yes",
+        "phone": "+92 300 9766912",
+        "service:vehicle:body_repair": "yes",
+        "service:vehicle:brakes": "yes",
+        "service:vehicle:car_repair": "yes",
+        "service:vehicle:oil_change": "yes",
+        "service:vehicle:repairs": "yes",
+        "shop": "car_repair",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0605751,
+          33.6027647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/771085785",
+      "properties": {
+        "@id": "way/771085785",
+        "amenity": "car_wash",
+        "building": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0746207,
+          33.5883967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/792694671",
+      "properties": {
+        "@id": "way/792694671",
+        "building": "yes",
+        "shop": "car_repair",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0509337,
+          33.6132432
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1085909144",
+      "properties": {
+        "@id": "way/1085909144",
+        "amenity": "fuel",
+        "brand": "Total",
+        "brand:wikidata": "Q154037",
+        "name": "Total Parco",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0742818,
+          33.6420232
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1096119344",
+      "properties": {
+        "@id": "node/1096119344",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Street 92",
+        "amenity": "car_wash",
+        "description": "Car Wash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0838921,
+          33.7173573
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1146083374",
+      "properties": {
+        "@id": "way/1146083374",
+        "amenity": "fuel",
+        "name": "Shaheen Petroleum Hascol Bahria",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1175201,
+          33.5404311
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1159464264",
+      "properties": {
+        "@id": "way/1159464264",
+        "building": "yes",
+        "image": "https://drive.google.com/file/d/1LeG77zoA-GEVRMlYNfpg5U2OgTYyGLUj/view?usp=sharing",
+        "name": "Mechanic shop",
+        "opening_hours": "9 t0 7",
+        "operator": "University Staff",
+        "shop": "car_repair",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.15782,
+          33.6469033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1282219167",
+      "properties": {
+        "@id": "way/1282219167",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Service Road West G5",
+        "amenity": "fuel",
+        "brand": "پاکستان اسٹیٹ آئل",
+        "brand:ar": "النفط الحكومية الباكستانية",
+        "brand:en": "Pakistan State Oil",
+        "brand:ks": "پاکستان اسٹیٹ آئل",
+        "brand:pa": "ਪਾਕਸਤਾਨ ਸਟੇਟ ਆਇਲ",
+        "brand:pnb": "پاکستان سٹیٹ آئیل",
+        "brand:short:en": "PSO",
+        "brand:ur": "پاکستان اسٹیٹ آئل",
+        "brand:wikidata": "Q2741455",
+        "brand:wikipedia": "ur:پاکستان اسٹیٹ آئل",
+        "brand:wikipedia:ur": "پاکستان اسٹیٹ آئل",
+        "name": "پاکستان اسٹیٹ آئل",
+        "name:ar": "النفط الحكومية الباكستانية",
+        "name:en": "Pakistan State Oil",
+        "name:ks": "پاکستان اسٹیٹ آئل",
+        "name:pa": "ਪਾਕਸਤਾਨ ਸਟੇਟ ਆਇਲ",
+        "name:pnb": "پاکستان سٹیٹ آئل",
+        "name:sd": "پاڪستان اسٽيٽ آئل",
+        "name:ur": "پاکستان اسٹیٹ آئل",
+        "short_name": "پی ایس او",
+        "short_name:en": "PSO",
+        "short_name:ur": "پی ایس او",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1047846,
+          33.7183173
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1293950268",
+      "properties": {
+        "@id": "way/1293950268",
+        "amenity": "fuel",
+        "brand": "پاکستان اسٹیٹ آئل",
+        "brand:en": "Pakistan State Oil",
+        "brand:pa": "ਪਾਕਸਤਾਨ ਸਟੇਟ ਆਇਲ",
+        "brand:pnb": "پاکستان سٹیٹ آئیل",
+        "brand:ur": "پاکستان اسٹیٹ آئل",
+        "brand:wikidata": "Q2741455",
+        "building": "roof",
+        "compressed_air": "yes",
+        "fuel:diesel": "yes",
+        "fuel:petrol": "yes",
+        "name": "پاکستان اسٹیٹ آئل",
+        "name:en": "Pakistan State Oil",
+        "name:pa": "ਪਾਕਸਤਾਨ ਸਟੇਟ ਆਇਲ",
+        "name:pnb": "پاکستان سٹیٹ آئیل",
+        "name:ur": "پاکستان اسٹیٹ آئل",
+        "self_service": "no",
+        "short_name:en": "PSO",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1327279,
+          33.5485552
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1362714215",
+      "properties": {
+        "@id": "node/1362714215",
+        "name": "Tire Shop",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1061731,
+          33.5730815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1362714217",
+      "properties": {
+        "@id": "node/1362714217",
+        "amenity": "fuel",
+        "name": "CNG Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1049819,
+          33.5681963
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1362714225",
+      "properties": {
+        "@id": "node/1362714225",
+        "amenity": "fuel",
+        "fuel:cng": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1051536,
+          33.5735063
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1363495834",
+      "properties": {
+        "@id": "node/1363495834",
+        "amenity": "fuel",
+        "brand": "طوطال",
+        "brand:ar": "طوطال",
+        "brand:en": "Total",
+        "brand:ur": "ٹوٹل",
+        "brand:wikidata": "Q154037",
+        "brand:wikipedia": "ar:طوطال",
+        "brand:wikipedia:ar": "طوطال",
+        "fuel:diesel": "yes",
+        "fuel:octane_97": "yes",
+        "name": "ٹوٹل",
+        "name:ar": "طوطال",
+        "name:en": "Total",
+        "name:ur": "ٹوٹل",
+        "operator": "ٹوٹل پارکو",
+        "operator:ar": "طوطال باركو",
+        "operator:en": "Total Parco",
+        "operator:ur": "ٹوٹل پارکو",
+        "operator:website": "https://www.totalparco.com.pk/",
+        "operator:wikidata": "Q85810269"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.075048,
+          33.5881746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1365161277",
+      "properties": {
+        "@id": "node/1365161277",
+        "amenity": "fuel",
+        "brand": "طوطال",
+        "brand:ar": "طوطال",
+        "brand:en": "Total",
+        "brand:ur": "ٹوٹل",
+        "brand:wikidata": "Q154037",
+        "brand:wikipedia": "ar:طوطال",
+        "brand:wikipedia:ar": "طوطال",
+        "name": "ٹوٹل",
+        "name:ar": "طوطال",
+        "name:en": "Total",
+        "name:ur": "ٹوٹل",
+        "operator": "ٹوٹل پارکو",
+        "operator:ar": "طوطال باركو",
+        "operator:en": "Total Parco",
+        "operator:ur": "ٹوٹل پارکو",
+        "operator:website": "https://www.totalparco.com.pk/",
+        "operator:wikidata": "Q85810269"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.081693,
+          33.6148425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1365195148",
+      "properties": {
+        "@id": "node/1365195148",
+        "amenity": "car_wash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.10448,
+          33.5567183
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1365195155",
+      "properties": {
+        "@id": "node/1365195155",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1034071,
+          33.5661414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1365195160",
+      "properties": {
+        "@id": "node/1365195160",
+        "amenity": "fuel",
+        "name": "Shaheen CNG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1010701,
+          33.5531244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1365195161",
+      "properties": {
+        "@id": "node/1365195161",
+        "amenity": "fuel",
+        "fuel:cng": "yes",
+        "name": "سی این جی",
+        "name:ar": "غاز طبيعي مضغوط",
+        "name:en": "CNG",
+        "name:etymology": "سی این جی",
+        "name:etymology:wikidata": "Q720050",
+        "name:etymology:wikipedia": "ur:سی این جی",
+        "name:ur": "سی این جی"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1045444,
+          33.5567205
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1411921096",
+      "properties": {
+        "@id": "node/1411921096",
+        "amenity": "fuel",
+        "name": "Tayyab CNG Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0973846,
+          33.5830592
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1412374750",
+      "properties": {
+        "@id": "node/1412374750",
+        "amenity": "fuel",
+        "fuel:cng": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0953697,
+          33.58408
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1412374757",
+      "properties": {
+        "@id": "node/1412374757",
+        "amenity": "fuel",
+        "fuel:cng": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0965725,
+          33.5830757
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1412374765",
+      "properties": {
+        "@id": "node/1412374765",
+        "amenity": "fuel",
+        "fuel:cng": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0940479,
+          33.5848651
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1414324521",
+      "properties": {
+        "@id": "node/1414324521",
+        "amenity": "fuel",
+        "brand": "PSO",
+        "name": "PSO filling Station",
+        "not:brand:wikidata": "Q2741455"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0485105,
+          33.595716
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1420018685",
+      "properties": {
+        "@id": "node/1420018685",
+        "amenity": "fuel",
+        "fuel:cng": "yes",
+        "name": "سی این جی",
+        "name:ar": "غاز طبيعي مضغوط",
+        "name:en": "CNG",
+        "name:etymology": "سی این جی",
+        "name:etymology:wikidata": "Q720050",
+        "name:etymology:wikipedia": "ur:سی این جی",
+        "name:ur": "سی این جی"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1026965,
+          33.5569296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1420018687",
+      "properties": {
+        "@id": "node/1420018687",
+        "amenity": "fuel",
+        "fuel:cng": "yes",
+        "name": "سی این جی",
+        "name:ar": "غاز طبيعي مضغوط",
+        "name:en": "CNG",
+        "name:etymology": "سی این جی",
+        "name:etymology:wikidata": "Q720050",
+        "name:etymology:wikipedia": "ur:سی این جی",
+        "name:ur": "سی این جی"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1023532,
+          33.5561428
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1420479751",
+      "properties": {
+        "@id": "node/1420479751",
+        "amenity": "fuel",
+        "fuel:cng": "yes",
+        "name": "سی این جی",
+        "name:ar": "غاز طبيعي مضغوط",
+        "name:en": "CNG",
+        "name:etymology": "سی این جی",
+        "name:etymology:wikidata": "Q720050",
+        "name:etymology:wikipedia": "ur:سی این جی",
+        "name:ur": "سی این جی"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1022298,
+          33.556943
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1452460683",
+      "properties": {
+        "@id": "way/1452460683",
+        "amenity": "fuel",
+        "brand": "ARAMCO",
+        "construction": "yes",
+        "name": "ARAMCO (Company Operated)",
+        "operator": "ARAMCO",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1685823,
+          33.5591509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1546837447",
+      "properties": {
+        "@id": "node/1546837447",
+        "name": "Ali Autos",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1494237,
+          33.5780388
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1548376179",
+      "properties": {
+        "@id": "node/1548376179",
+        "amenity": "fuel",
+        "name": "KORAL CNG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1474469,
+          33.5870938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1548376189",
+      "properties": {
+        "@id": "node/1548376189",
+        "amenity": "fuel",
+        "name": "Kaleem CNG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1476662,
+          33.5867453
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1558047105",
+      "properties": {
+        "@id": "way/1558047105",
+        "amenity": "fuel",
+        "brand": "Independent",
+        "fuel:cng": "yes",
+        "fuel:diesel": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0830122,
+          33.6626321
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1573870013",
+      "properties": {
+        "@id": "way/1573870013",
+        "amenity": "fuel",
+        "brand": "Total Parco",
+        "fuel:diesel": "yes",
+        "fuel:octane_88": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Total Parco Petrol Pump",
+        "not:brand:wikidata": "Q154037",
+        "operator": "Total Parco",
+        "self_service": "no",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0985441,
+          33.6525165
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1585804489",
+      "properties": {
+        "@id": "way/1585804489",
+        "amenity": "car_wash",
+        "automated": "no",
+        "building": "shed",
+        "image": "https://drive.google.com/file/d/1LeG77zoA-GEVRMlYNfpg5U2OgTYyGLUj/view?usp=sharing",
+        "name": "University Bus wash",
+        "opening_hours": "9 to 8",
+        "operator": "University Staff",
+        "self_service": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1577588,
+          33.6469806
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1668280625",
+      "properties": {
+        "@id": "node/1668280625",
+        "addr:street": "Lehtrar Road",
+        "amenity": "fuel",
+        "brand": "Attock",
+        "fuel:biodiesel": "no",
+        "fuel:cng": "yes",
+        "fuel:diesel": "yes",
+        "fuel:octane_97": "yes",
+        "name": "Attock Petrol Pump",
+        "opening_hours": "24/7",
+        "operator": "Attock",
+        "website": "https://apl.com.pk/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1330695,
+          33.6333323
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1670684196",
+      "properties": {
+        "@id": "node/1670684196",
+        "amenity": "fuel",
+        "name": "Zic HTL Fuel Station, Taramri"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1635453,
+          33.6437206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1670684205",
+      "properties": {
+        "@id": "node/1670684205",
+        "amenity": "fuel",
+        "fuel:biodiesel": "no",
+        "fuel:biogas": "no",
+        "fuel:cng": "yes",
+        "fuel:diesel": "no",
+        "name": "Irfan CNG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1646504,
+          33.6440376
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1672924370",
+      "properties": {
+        "@id": "node/1672924370",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "addr:street": "Sadiqabad Road",
+        "amenity": "fuel",
+        "name": "Unique CNG Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0761058,
+          33.6342061
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1672924393",
+      "properties": {
+        "@id": "node/1672924393",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "addr:street": "Sadiqabad Road",
+        "amenity": "fuel",
+        "brand": "پاکستان اسٹیٹ آئل",
+        "brand:ar": "النفط الحكومية الباكستانية",
+        "brand:ks": "پاکستان اسٹیٹ آئل",
+        "brand:ur": "پاکستان اسٹیٹ آئل",
+        "brand:wikidata": "Q2741455",
+        "brand:wikipedia": "ur:پاکستان اسٹیٹ آئل",
+        "brand:wikipedia:ur": "پاکستان اسٹیٹ آئل",
+        "name": "پاکستان اسٹیٹ آئل",
+        "name:ar": "النفط الحكومية الباكستانية",
+        "name:en": "Pakistan State Oil",
+        "name:ks": "پاکستان اسٹیٹ آئل",
+        "name:pnb": "پاکستان سٹیٹ آئل",
+        "name:sd": "پاڪستان اسٽيٽ آئل",
+        "name:ur": "پاکستان اسٹیٹ آئل",
+        "short_name": "پی ایس او",
+        "short_name:ur": "پی ایس او"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0764433,
+          33.6341211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1673481789",
+      "properties": {
+        "@id": "node/1673481789",
+        "amenity": "fuel",
+        "name": "Millat CNG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1696069,
+          33.6447668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1674214238",
+      "properties": {
+        "@id": "node/1674214238",
+        "amenity": "fuel",
+        "name": "SHAN CNG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1090128,
+          33.6293146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1674221947",
+      "properties": {
+        "@id": "node/1674221947",
+        "amenity": "fuel",
+        "name": "ARAMCO Petrol pump"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1011446,
+          33.6284938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1674222041",
+      "properties": {
+        "@id": "node/1674222041",
+        "amenity": "fuel",
+        "name": "Al-Malik Petrol Pump"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0920291,
+          33.6283676
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1698078343",
+      "properties": {
+        "@id": "node/1698078343",
+        "amenity": "car_wash",
+        "automated": "no",
+        "name": "PSO Car Wash",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1326465,
+          33.5484754
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1707162833",
+      "properties": {
+        "@id": "node/1707162833",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Rehman Baba Road",
+        "amenity": "fuel",
+        "brand": "پاکستان اسٹیٹ آئل",
+        "brand:ar": "النفط الحكومية الباكستانية",
+        "brand:ks": "پاکستان اسٹیٹ آئل",
+        "brand:ur": "پاکستان اسٹیٹ آئل",
+        "brand:wikidata": "Q2741455",
+        "brand:wikipedia": "ur:پاکستان اسٹیٹ آئل",
+        "brand:wikipedia:ur": "پاکستان اسٹیٹ آئل",
+        "name": "پاکستان اسٹیٹ آئل",
+        "name:ar": "النفط الحكومية الباكستانية",
+        "name:en": "Pakistan State Oil",
+        "name:ks": "پاکستان اسٹیٹ آئل",
+        "name:pnb": "پاکستان سٹیٹ آئل",
+        "name:sd": "پاڪستان اسٽيٽ آئل",
+        "name:ur": "پاکستان اسٹیٹ آئل",
+        "short_name": "پی ایس او",
+        "short_name:ur": "پی ایس او"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0719737,
+          33.70414
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1787149681",
+      "properties": {
+        "@id": "node/1787149681",
+        "amenity": "car_wash",
+        "automated": "no",
+        "name": "Service Station",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1698238,
+          33.7197094
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1793986904",
+      "properties": {
+        "@id": "node/1793986904",
+        "name": "auto DOC",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0710256,
+          33.6528957
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1793992911",
+      "properties": {
+        "@id": "node/1793992911",
+        "name": "Zain battery and oilchange auto workshop",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0704945,
+          33.6535878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1793995332",
+      "properties": {
+        "@id": "node/1793995332",
+        "name": "Waseem auto workshop",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0701673,
+          33.6539718
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1793996553",
+      "properties": {
+        "@id": "node/1793996553",
+        "name": "auto machnic workshop",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0700332,
+          33.6541772
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1794004048",
+      "properties": {
+        "@id": "node/1794004048",
+        "name": "bowray tyres",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0703497,
+          33.6546997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1794005043",
+      "properties": {
+        "@id": "node/1794005043",
+        "name": "bridgestone tyres",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0704784,
+          33.6545077
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1794007191",
+      "properties": {
+        "@id": "node/1794007191",
+        "name": "ch.arshad auto electronics workshop",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0706611,
+          33.6542663
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1794007677",
+      "properties": {
+        "@id": "node/1794007677",
+        "name": "Mahsa ALLAH auto workshop",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0709236,
+          33.653878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1794010051",
+      "properties": {
+        "@id": "node/1794010051",
+        "amenity": "fuel",
+        "name": "diamond CNG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.071208,
+          33.652659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1891103597",
+      "properties": {
+        "@id": "node/1891103597",
+        "amenity": "fuel",
+        "fuel:1_25": "no",
+        "fuel:1_50": "no",
+        "fuel:GTL_diesel": "no",
+        "fuel:HGV_diesel": "no",
+        "fuel:biodiesel": "no",
+        "fuel:biogas": "no",
+        "fuel:cng": "yes",
+        "fuel:diesel": "no",
+        "fuel:e10": "no",
+        "fuel:e85": "no",
+        "fuel:lpg": "no",
+        "fuel:octane_100": "no",
+        "fuel:octane_91": "no",
+        "fuel:octane_95": "no",
+        "fuel:octane_98": "no",
+        "name": "CNG Station",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0815355,
+          33.6527812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1991976809",
+      "properties": {
+        "@id": "node/1991976809",
+        "amenity": "fuel",
+        "fuel:cng": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0941298,
+          33.6520206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2381182414",
+      "properties": {
+        "@id": "node/2381182414",
+        "amenity": "fuel",
+        "brand": "پاکستان اسٹیٹ آئل",
+        "brand:ar": "النفط الحكومية الباكستانية",
+        "brand:ks": "پاکستان اسٹیٹ آئل",
+        "brand:ur": "پاکستان اسٹیٹ آئل",
+        "brand:wikidata": "Q2741455",
+        "brand:wikipedia": "ur:پاکستان اسٹیٹ آئل",
+        "brand:wikipedia:ur": "پاکستان اسٹیٹ آئل",
+        "building": "yes",
+        "name": "پاکستان اسٹیٹ آئل",
+        "name:ar": "النفط الحكومية الباكستانية",
+        "name:en": "Pakistan State Oil",
+        "name:ks": "پاکستان اسٹیٹ آئل",
+        "name:pnb": "پاکستان سٹیٹ آئل",
+        "name:sd": "پاڪستان اسٽيٽ آئل",
+        "name:ur": "پاکستان اسٹیٹ آئل",
+        "short_name": "پی ایس او",
+        "short_name:ur": "پی ایس او"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1567294,
+          33.5688406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2381289638",
+      "properties": {
+        "@id": "node/2381289638",
+        "amenity": "car_wash",
+        "brand": "پاکستان اسٹیٹ آئل",
+        "brand:ar": "النفط الحكومية الباكستانية",
+        "brand:ks": "پاکستان اسٹیٹ آئل",
+        "brand:ur": "پاکستان اسٹیٹ آئل",
+        "brand:wikidata": "Q2741455",
+        "brand:wikipedia": "ur:پاکستان اسٹیٹ آئل",
+        "brand:wikipedia:ur": "پاکستان اسٹیٹ آئل",
+        "name": "پاکستان اسٹیٹ آئل",
+        "name:ar": "النفط الحكومية الباكستانية",
+        "name:en": "Pakistan State Oil",
+        "name:ks": "پاکستان اسٹیٹ آئل",
+        "name:pnb": "پاکستان سٹیٹ آئل",
+        "name:sd": "پاڪستان اسٽيٽ آئل",
+        "name:ur": "پاکستان اسٹیٹ آئل",
+        "short_name": "پی ایس او",
+        "short_name:ur": "پی ایس او"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1559474,
+          33.5687587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2381293459",
+      "properties": {
+        "@id": "node/2381293459",
+        "name": "Tire Shop",
+        "shop": "tyres"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1564018,
+          33.5689811
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2382402085",
+      "properties": {
+        "@id": "node/2382402085",
+        "amenity": "fuel",
+        "brand": "پاکستان اسٹیٹ آئل",
+        "brand:ar": "النفط الحكومية الباكستانية",
+        "brand:ks": "پاکستان اسٹیٹ آئل",
+        "brand:ur": "پاکستان اسٹیٹ آئل",
+        "brand:wikidata": "Q2741455",
+        "brand:wikipedia": "ur:پاکستان اسٹیٹ آئل",
+        "brand:wikipedia:ur": "پاکستان اسٹیٹ آئل",
+        "building": "yes",
+        "name": "پاکستان اسٹیٹ آئل",
+        "name:ar": "النفط الحكومية الباكستانية",
+        "name:en": "Pakistan State Oil",
+        "name:ks": "پاکستان اسٹیٹ آئل",
+        "name:pnb": "پاکستان سٹیٹ آئل",
+        "name:sd": "پاڪستان اسٽيٽ آئل",
+        "name:ur": "پاکستان اسٹیٹ آئل",
+        "short_name": "پی ایس او",
+        "short_name:ur": "پی ایس او"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.086187,
+          33.5610935
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2382402086",
+      "properties": {
+        "@id": "node/2382402086",
+        "amenity": "fuel",
+        "building": "yes",
+        "fuel:cng": "yes",
+        "name": "سی این جی",
+        "name:ar": "غاز طبيعي مضغوط",
+        "name:en": "CNG",
+        "name:etymology": "سی این جی",
+        "name:etymology:wikidata": "Q720050",
+        "name:etymology:wikipedia": "ur:سی این جی",
+        "name:ur": "سی این جی"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0862842,
+          33.5605306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2382402090",
+      "properties": {
+        "@id": "node/2382402090",
+        "amenity": "fuel",
+        "building": "yes",
+        "fuel:cng": "yes",
+        "name": "سی این جی",
+        "name:ar": "غاز طبيعي مضغوط",
+        "name:en": "CNG",
+        "name:etymology": "سی این جی",
+        "name:etymology:wikidata": "Q720050",
+        "name:etymology:wikipedia": "ur:سی این جی",
+        "name:ur": "سی این جی"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0792872,
+          33.5641429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2385542376",
+      "properties": {
+        "@id": "node/2385542376",
+        "amenity": "fuel",
+        "brand": "پاکستان اسٹیٹ آئل",
+        "brand:ar": "النفط الحكومية الباكستانية",
+        "brand:ks": "پاکستان اسٹیٹ آئل",
+        "brand:ur": "پاکستان اسٹیٹ آئل",
+        "brand:wikidata": "Q2741455",
+        "brand:wikipedia": "ur:پاکستان اسٹیٹ آئل",
+        "brand:wikipedia:ur": "پاکستان اسٹیٹ آئل",
+        "building": "yes",
+        "name": "پاکستان اسٹیٹ آئل",
+        "name:ar": "النفط الحكومية الباكستانية",
+        "name:en": "Pakistan State Oil",
+        "name:ks": "پاکستان اسٹیٹ آئل",
+        "name:pnb": "پاکستان سٹیٹ آئل",
+        "name:sd": "پاڪستان اسٽيٽ آئل",
+        "name:ur": "پاکستان اسٹیٹ آئل",
+        "short_name": "پی ایس او",
+        "short_name:ur": "پی ایس او"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0527428,
+          33.5675472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2387018724",
+      "properties": {
+        "@id": "node/2387018724",
+        "amenity": "fuel",
+        "brand": "شیل",
+        "brand:ar": "شل",
+        "brand:ur": "شیل",
+        "brand:wikidata": "Q154950",
+        "brand:wikipedia": "ur:رائل دٹچ شیل",
+        "brand:wikipedia:ar": "رويال داتش شل",
+        "brand:wikipedia:ur": "رائل دٹچ شیل",
+        "building": "yes",
+        "name": "شیل",
+        "name:ar": "شل",
+        "name:en": "Shell",
+        "name:fa": "شل",
+        "name:pa": "ਸ਼ੈਲ",
+        "name:ur": "شیل"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0456281,
+          33.5888782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2396903948",
+      "properties": {
+        "@id": "node/2396903948",
+        "amenity": "fuel",
+        "brand": "پاکستان اسٹیٹ آئل",
+        "brand:ar": "النفط الحكومية الباكستانية",
+        "brand:ks": "پاکستان اسٹیٹ آئل",
+        "brand:ur": "پاکستان اسٹیٹ آئل",
+        "brand:wikidata": "Q2741455",
+        "brand:wikipedia": "ur:پاکستان اسٹیٹ آئل",
+        "brand:wikipedia:ur": "پاکستان اسٹیٹ آئل",
+        "building": "yes",
+        "name": "پاکستان اسٹیٹ آئل",
+        "name:ar": "النفط الحكومية الباكستانية",
+        "name:en": "Pakistan State Oil",
+        "name:ks": "پاکستان اسٹیٹ آئل",
+        "name:pnb": "پاکستان سٹیٹ آئل",
+        "name:sd": "پاڪستان اسٽيٽ آئل",
+        "name:ur": "پاکستان اسٹیٹ آئل",
+        "short_name": "پی ایس او",
+        "short_name:ur": "پی ایس او"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0827453,
+          33.5632445
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2397989942",
+      "properties": {
+        "@id": "node/2397989942",
+        "amenity": "fuel",
+        "brand": "پاکستان اسٹیٹ آئل",
+        "brand:ar": "النفط الحكومية الباكستانية",
+        "brand:ks": "پاکستان اسٹیٹ آئل",
+        "brand:ur": "پاکستان اسٹیٹ آئل",
+        "brand:wikidata": "Q2741455",
+        "brand:wikipedia": "ur:پاکستان اسٹیٹ آئل",
+        "brand:wikipedia:ur": "پاکستان اسٹیٹ آئل",
+        "building": "yes",
+        "name": "پاکستان اسٹیٹ آئل",
+        "name:ar": "النفط الحكومية الباكستانية",
+        "name:en": "Pakistan State Oil",
+        "name:ks": "پاکستان اسٹیٹ آئل",
+        "name:pnb": "پاکستان سٹیٹ آئل",
+        "name:sd": "پاڪستان اسٽيٽ آئل",
+        "name:ur": "پاکستان اسٹیٹ آئل",
+        "short_name": "پی ایس او",
+        "short_name:ur": "پی ایس او"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0722328,
+          33.5762333
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2442157580",
+      "properties": {
+        "@id": "node/2442157580",
+        "amenity": "fuel",
+        "building": "yes",
+        "name": "ARL"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0789174,
+          33.5564275
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2509372418",
+      "properties": {
+        "@id": "node/2509372418",
+        "amenity": "fuel",
+        "building": "yes",
+        "name": "CNG Petrol"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0929033,
+          33.5584857
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2509375950",
+      "properties": {
+        "@id": "node/2509375950",
+        "amenity": "fuel",
+        "building": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1011021,
+          33.5530478
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2665707272",
+      "properties": {
+        "@id": "node/2665707272",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "amenity": "fuel",
+        "name": "Madina CNG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1279386,
+          33.600647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2666930932",
+      "properties": {
+        "@id": "node/2666930932",
+        "amenity": "fuel",
+        "name": "Pak CNG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1098831,
+          33.6080002
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2666937443",
+      "properties": {
+        "@id": "node/2666937443",
+        "amenity": "fuel",
+        "name": "Total CNG & Petrol Pump"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1234666,
+          33.6191566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2666937444",
+      "properties": {
+        "@id": "node/2666937444",
+        "amenity": "fuel",
+        "name": "AR Traders CNG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1207522,
+          33.6227302
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2668898911",
+      "properties": {
+        "@id": "node/2668898911",
+        "amenity": "car_wash",
+        "name": "Al Haseeb Car Wash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1288848,
+          33.5981596
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2668903133",
+      "properties": {
+        "@id": "node/2668903133",
+        "name": "Madina AutoWorkshop",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1280878,
+          33.6009133
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2775043348",
+      "properties": {
+        "@id": "node/2775043348",
+        "amenity": "fuel",
+        "brand": "پاکستان اسٹیٹ آئل",
+        "brand:ar": "النفط الحكومية الباكستانية",
+        "brand:ks": "پاکستان اسٹیٹ آئل",
+        "brand:ur": "پاکستان اسٹیٹ آئل",
+        "brand:wikidata": "Q2741455",
+        "brand:wikipedia": "ur:پاکستان اسٹیٹ آئل",
+        "brand:wikipedia:ur": "پاکستان اسٹیٹ آئل",
+        "name": "پاکستان اسٹیٹ آئل",
+        "name:ar": "النفط الحكومية الباكستانية",
+        "name:en": "Pakistan State Oil",
+        "name:ks": "پاکستان اسٹیٹ آئل",
+        "name:pnb": "پاکستان سٹیٹ آئل",
+        "name:sd": "پاڪستان اسٽيٽ آئل",
+        "name:ur": "پاکستان اسٹیٹ آئل",
+        "opening_hours": "Sa-Su 00:00-24:00",
+        "short_name": "پی ایس او",
+        "short_name:ur": "پی ایس او"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1314077,
+          33.5312884
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3038926834",
+      "properties": {
+        "@id": "node/3038926834",
+        "amenity": "fuel",
+        "name": "Midway CNG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0736067,
+          33.6347533
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3259462602",
+      "properties": {
+        "@id": "node/3259462602",
+        "amenity": "fuel",
+        "name": "Caltex Petrol Pump"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1726735,
+          33.5429178
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4139933089",
+      "properties": {
+        "@id": "node/4139933089",
+        "addr:street": "Khayaban-e-Suhrwardy",
+        "name": "Al Madina Diesel Laboratory",
+        "opening_hours": "Mo-Sa 10:00-22:00",
+        "phone": "03005566893",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0684107,
+          33.6974207
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4139985089",
+      "properties": {
+        "@id": "node/4139985089",
+        "addr:city": "اسلام آباد",
+        "addr:street": "اسٹریٹ 33",
+        "name": "بلال کار الیکٹریشن",
+        "name:en": "Bilal Car Electrician",
+        "name:ur": "بلال کار الیکٹریشن",
+        "opening_hours": "Mo-Sa 10:00-13:00, 19:00-22:00; Su",
+        "phone": "03345143779",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.06741,
+          33.6996421
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4150497504",
+      "properties": {
+        "@id": "node/4150497504",
+        "addr:street": "Grand Trunk Road",
+        "amenity": "fuel",
+        "name": "PSO (company operated)"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.045987,
+          33.5976088
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4151738789",
+      "properties": {
+        "@id": "node/4151738789",
+        "addr:housenumber": "plot 14",
+        "addr:street": "Street 1",
+        "name": "sajjad auto workshop",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0424472,
+          33.6537298
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4156760893",
+      "properties": {
+        "@id": "node/4156760893",
+        "addr:street": "Kuri Road",
+        "amenity": "fuel",
+        "name": "Tabuk CNG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0920462,
+          33.6372347
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4259626889",
+      "properties": {
+        "@id": "node/4259626889",
+        "addr:postcode": "44000",
+        "addr:street": "Islamabad Highway",
+        "amenity": "fuel",
+        "brand": "پاکستان اسٹیٹ آئل",
+        "brand:ar": "النفط الحكومية الباكستانية",
+        "brand:ks": "پاکستان اسٹیٹ آئل",
+        "brand:ur": "پاکستان اسٹیٹ آئل",
+        "brand:wikidata": "Q2741455",
+        "brand:wikipedia": "ur:پاکستان اسٹیٹ آئل",
+        "brand:wikipedia:ur": "پاکستان اسٹیٹ آئل",
+        "name": "پاکستان اسٹیٹ آئل",
+        "name:ar": "النفط الحكومية الباكستانية",
+        "name:en": "Pakistan State Oil",
+        "name:ks": "پاکستان اسٹیٹ آئل",
+        "name:pnb": "پاکستان سٹیٹ آئل",
+        "name:sd": "پاڪستان اسٽيٽ آئل",
+        "name:ur": "پاکستان اسٹیٹ آئل",
+        "short_name": "پی ایس او",
+        "short_name:ur": "پی ایس او"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1566458,
+          33.5688472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4378743891",
+      "properties": {
+        "@id": "node/4378743891",
+        "addr:street": "Faiz Ahmed Faiz Road",
+        "amenity": "fuel",
+        "name": "Attock Gas Station",
+        "name:en": "Attock Gas Station",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.060551,
+          33.6806786
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4401151390",
+      "properties": {
+        "@id": "node/4401151390",
+        "amenity": "fuel",
+        "name": "Attock Petrol & Cng station",
+        "name:en": "Attock Petrol & Cng station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0707406,
+          33.6130691
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4409224591",
+      "properties": {
+        "@id": "node/4409224591",
+        "amenity": "car_wash",
+        "name": "express wash",
+        "name:en": "express wash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0754777,
+          33.6258513
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4409244889",
+      "properties": {
+        "@id": "node/4409244889",
+        "name": "naem auto moter workshop",
+        "name:en": "naem auto moter workshop",
+        "phone": "03005062943",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0756767,
+          33.6259025
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4416319726",
+      "properties": {
+        "@id": "node/4416319726",
+        "amenity": "fuel",
+        "brand": "پاکستان اسٹیٹ آئل",
+        "brand:ar": "النفط الحكومية الباكستانية",
+        "brand:ks": "پاکستان اسٹیٹ آئل",
+        "brand:ur": "پاکستان اسٹیٹ آئل",
+        "brand:wikidata": "Q2741455",
+        "brand:wikipedia": "ur:پاکستان اسٹیٹ آئل",
+        "brand:wikipedia:ur": "پاکستان اسٹیٹ آئل",
+        "name": "پاکستان اسٹیٹ آئل",
+        "name:ar": "النفط الحكومية الباكستانية",
+        "name:en": "Pakistan State Oil",
+        "name:ks": "پاکستان اسٹیٹ آئل",
+        "name:pnb": "پاکستان سٹیٹ آئل",
+        "name:sd": "پاڪستان اسٽيٽ آئل",
+        "name:ur": "پاکستان اسٹیٹ آئل",
+        "short_name": "پی ایس او",
+        "short_name:ur": "پی ایس او"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0508696,
+          33.6238964
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4416336752",
+      "properties": {
+        "@id": "node/4416336752",
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0521034,
+          33.6244057
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4416336777",
+      "properties": {
+        "@id": "node/4416336777",
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0510895,
+          33.6256251
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4416337021",
+      "properties": {
+        "@id": "node/4416337021",
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0518942,
+          33.6248546
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4416337028",
+      "properties": {
+        "@id": "node/4416337028",
+        "amenity": "fuel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0522214,
+          33.6241913
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4416685894",
+      "properties": {
+        "@id": "node/4416685894",
+        "email": "w.ahmed3@aol.com",
+        "name:en": "Toyota Service Center and Spare Parts",
+        "opening_hours": "Sa-Th 10:00-22:00",
+        "phone": "03315600026",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1294014,
+          33.6018797
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4503681564",
+      "properties": {
+        "@id": "node/4503681564",
+        "amenity": "fuel",
+        "name": "PSO Station & CNG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0632456,
+          33.6605005
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4503826806",
+      "properties": {
+        "@id": "node/4503826806",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Street 14",
+        "name": "Nazir Automobiles",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0518489,
+          33.6894677
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4506413291",
+      "properties": {
+        "@id": "node/4506413291",
+        "amenity": "car_wash",
+        "name": "BJ Home",
+        "name:en": "BJ Home"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0750255,
+          33.6303741
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4581606692",
+      "properties": {
+        "@id": "node/4581606692",
+        "name": "waqas auto",
+        "name:en": "waqas auto",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0423179,
+          33.6539128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4603321603",
+      "properties": {
+        "@id": "node/4603321603",
+        "amenity": "fuel",
+        "name": "attock petrol",
+        "name:en": "attock petrol"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0463124,
+          33.6166573
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4774743521",
+      "properties": {
+        "@id": "node/4774743521",
+        "addr:street": "5th Road",
+        "amenity": "fuel",
+        "compressed_air": "yes",
+        "name": "shell petrol pump",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0686463,
+          33.6389973
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4816133321",
+      "properties": {
+        "@id": "node/4816133321",
+        "amenity": "fuel",
+        "check_date": "2024-09-05",
+        "internet_access": "no",
+        "name": "PSO Pump Rehman Baba Road Sector I-8/3 Islamabad",
+        "name:en": "PSO Pump Rehman Baba Road Sector I-8/3 Islamabad",
+        "opening_hours": "24/7",
+        "operator": "PSO",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0771862,
+          33.6682892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4876131822",
+      "properties": {
+        "@id": "node/4876131822",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Khayaban-e-Suhrwardy",
+        "name": "Shell Tyre Shop",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0920211,
+          33.709203
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4899250489",
+      "properties": {
+        "@id": "node/4899250489",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "addr:street": "Murree Road",
+        "name": "Ghosia Alignment and Workshop",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0859991,
+          33.662559
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4899250507",
+      "properties": {
+        "@id": "node/4899250507",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "addr:street": "Murree Road",
+        "amenity": "fuel",
+        "name": "PSO Inayat Filling Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0820888,
+          33.6556012
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4899250511",
+      "properties": {
+        "@id": "node/4899250511",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "addr:street": "Murree Road",
+        "amenity": "fuel",
+        "brand": "شیل",
+        "brand:ar": "شل",
+        "brand:ur": "شیل",
+        "brand:wikidata": "Q154950",
+        "brand:wikipedia": "ur:رائل دٹچ شیل",
+        "brand:wikipedia:ar": "رويال داتش شل",
+        "brand:wikipedia:ur": "رائل دٹچ شیل",
+        "name": "شیل",
+        "name:ar": "شل",
+        "name:en": "Shell",
+        "name:fa": "شل",
+        "name:pa": "ਸ਼ੈਲ",
+        "name:ur": "شیل"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.081519,
+          33.6543904
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4901403901",
+      "properties": {
+        "@id": "node/4901403901",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "addr:street": "Murree Road",
+        "amenity": "fuel",
+        "name": "Total Parco Petrol Pump"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0669668,
+          33.6228367
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4901469607",
+      "properties": {
+        "@id": "node/4901469607",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "addr:street": "Murree Road",
+        "amenity": "fuel",
+        "name": "CNG Filling Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0662751,
+          33.6167568
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4901472673",
+      "properties": {
+        "@id": "node/4901472673",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "addr:street": "Murree Road",
+        "amenity": "fuel",
+        "brand": "شیل",
+        "brand:ar": "شل",
+        "brand:ur": "شیل",
+        "brand:wikidata": "Q154950",
+        "brand:wikipedia": "ur:رائل دٹچ شیل",
+        "brand:wikipedia:ar": "رويال داتش شل",
+        "brand:wikipedia:ur": "رائل دٹچ شیل",
+        "name": "شیل",
+        "name:ar": "شل",
+        "name:en": "Shell",
+        "name:fa": "شل",
+        "name:pa": "ਸ਼ੈਲ",
+        "name:ur": "شیل"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0657428,
+          33.6045752
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4942272727",
+      "properties": {
+        "@id": "node/4942272727",
+        "amenity": "fuel",
+        "name": "پٹرول پمپ",
+        "name:en": "Petrol Pump",
+        "name:ur": "پٹرول پمپ"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0619309,
+          33.6314035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4966392703",
+      "properties": {
+        "@id": "node/4966392703",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Street 28",
+        "name": "Baig Autos",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0702055,
+          33.6986436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4966399255",
+      "properties": {
+        "@id": "node/4966399255",
+        "addr:city": "اسلام آباد",
+        "addr:city:ar": "إسلام آباد",
+        "addr:city:en": "Islamabad",
+        "addr:city:ks": "اِسلام آبادٖ",
+        "addr:city:pnb": "اسلام آباد",
+        "addr:city:ps": "اسلام آباد",
+        "addr:city:sd": "اسلام آباد",
+        "addr:city:ur": "اسلام آباد",
+        "addr:street": "Street 28",
+        "name": "Japan Auto Workshop",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0686606,
+          33.6978291
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5175855723",
+      "properties": {
+        "@id": "node/5175855723",
+        "name": "AMX Honda",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0472905,
+          33.6622162
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5244009723",
+      "properties": {
+        "@id": "node/5244009723",
+        "addr:street": "IJP Road",
+        "amenity": "fuel",
+        "name": "Shell Petrol pump",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0493253,
+          33.6438919
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5244010222",
+      "properties": {
+        "@id": "node/5244010222",
+        "addr:street": "Khayaban e Sirsyed",
+        "amenity": "fuel",
+        "name": "Apna CNG",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.04389,
+          33.6407931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5244010223",
+      "properties": {
+        "@id": "node/5244010223",
+        "addr:street": "Khayaban e Sirsyed",
+        "amenity": "fuel",
+        "name": "Golden CNG",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0436302,
+          33.6407269
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5308575621",
+      "properties": {
+        "@id": "node/5308575621",
+        "addr:postcode": "46000",
+        "addr:street": "Rawal Road",
+        "amenity": "fuel",
+        "name": "Hascol Petrol Station",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0824266,
+          33.6083306
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5333673321",
+      "properties": {
+        "@id": "node/5333673321",
+        "addr:street": "Marir Choke",
+        "name": "Auto Repairing Market",
+        "opening_hours": "Sa-Th 10:00-19:00",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0630909,
+          33.601272
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5690558221",
+      "properties": {
+        "@id": "node/5690558221",
+        "addr:street": "Chaudary Market, Chah-e-Sultan",
+        "name": "Burraq Autos",
+        "opening_hours": "Sa-Th 09:30-19:00",
+        "operator": "Yousaf Khan",
+        "phone": "03030287727",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0753109,
+          33.6197579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5728298421",
+      "properties": {
+        "@id": "node/5728298421",
+        "addr:street": "Tipu Road",
+        "name": "Auto Workshop Market",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0809926,
+          33.6055466
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6051914187",
+      "properties": {
+        "@id": "node/6051914187",
+        "amenity": "fuel",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0607116,
+          33.6434083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6382122932",
+      "properties": {
+        "@id": "node/6382122932",
+        "name": "ASIF Lahori, Vehicles Denting and Painting Shop",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0527614,
+          33.657251
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6397301917",
+      "properties": {
+        "@id": "node/6397301917",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "addr:street": "Dhamial Road",
+        "amenity": "fuel",
+        "fuel:gasoline": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0406446,
+          33.5776454
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6397301918",
+      "properties": {
+        "@id": "node/6397301918",
+        "addr:city": "راولپنڈی",
+        "addr:city:en": "Rawalpindi",
+        "addr:city:fr": "Rawalpindi",
+        "addr:city:pa": "ਰਾਵਲਪਿੰਡੀ",
+        "addr:city:pnb": "راولپنڈی",
+        "addr:city:ur": "راولپنڈی",
+        "addr:street": "Dhamial Road",
+        "amenity": "fuel",
+        "fuel:gasoline": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0409048,
+          33.5774331
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6423582986",
+      "properties": {
+        "@id": "node/6423582986",
+        "addr:street": "Street 22",
+        "name": "Motor Clean",
+        "opening_hours": "Mo-Sa 10:00-19:00",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0565784,
+          33.6916446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6627097985",
+      "properties": {
+        "@id": "node/6627097985",
+        "amenity": "fuel",
+        "check_date": "2025-12-07",
+        "name": "Abbasi CNG"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0716495,
+          33.655664
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6627098085",
+      "properties": {
+        "@id": "node/6627098085",
+        "name": "Super wheel Alignment",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0707009,
+          33.6551123
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6966220885",
+      "properties": {
+        "@id": "node/6966220885",
+        "addr:street": "Service Road East I10",
+        "name": "Auto Club",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0441985,
+          33.6543845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7274594961",
+      "properties": {
+        "@id": "node/7274594961",
+        "amenity": "fuel",
+        "brand": "طوطال",
+        "brand:ar": "طوطال",
+        "brand:en": "Total",
+        "brand:ur": "ٹوٹل",
+        "brand:wikidata": "Q154037",
+        "brand:wikipedia": "ar:طوطال",
+        "brand:wikipedia:ar": "طوطال",
+        "name": "ٹوٹل",
+        "name:ar": "طوطال",
+        "name:en": "Total",
+        "name:ur": "ٹوٹل",
+        "operator": "ٹوٹل پارکو",
+        "operator:ar": "طوطال باركو",
+        "operator:en": "Total Parco",
+        "operator:ur": "ٹوٹل پارکو",
+        "operator:website": "https://www.totalparco.com.pk/",
+        "operator:wikidata": "Q85810269"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1028167,
+          33.5481672
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7387070589",
+      "properties": {
+        "@id": "node/7387070589",
+        "addr:street": "Near Save Mart national police foundation",
+        "name": "Hybrid DOC Hybrid Car Solutions",
+        "operator": "Adeel",
+        "phone": "03028555444",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1334171,
+          33.5644918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8038977585",
+      "properties": {
+        "@id": "node/8038977585",
+        "addr:postcode": "46000",
+        "addr:street": "Tipu Road",
+        "amenity": "fuel",
+        "name": "Bilal CNG",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0717306,
+          33.6036038
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8038977685",
+      "properties": {
+        "@id": "node/8038977685",
+        "addr:postcode": "46000",
+        "addr:street": "Tipu Road",
+        "amenity": "fuel",
+        "name": "Zam Zam Hascol Petrol Pump",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0717546,
+          33.6033091
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8093772517",
+      "properties": {
+        "@id": "node/8093772517",
+        "addr:street": "Tipu Road",
+        "name": "Waseem Tyre Repair Services",
+        "opening_hours": "Sa-Th 09:00-21:00",
+        "phone": "+923455089152",
+        "shop": "tyres"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.072018,
+          33.6035996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8093808218",
+      "properties": {
+        "@id": "node/8093808218",
+        "addr:street": "Tipu Road",
+        "name": "Go Pump Tyre Repair & Pencture Shop",
+        "shop": "tyres"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0832769,
+          33.6063836
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8408058217",
+      "properties": {
+        "@id": "node/8408058217",
+        "amenity": "fuel",
+        "name": "Attock Filling Station"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.16957,
+          33.5360627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10665597718",
+      "properties": {
+        "@id": "node/10665597718",
+        "amenity": "fuel",
+        "name": "Shaheen Petroleum Hascol Bahria"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1175147,
+          33.5402727
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11052958175",
+      "properties": {
+        "@id": "node/11052958175",
+        "name": "Jutt Tyre Shop",
+        "shop": "tyres"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1598156,
+          33.6262313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11056628895",
+      "properties": {
+        "@id": "node/11056628895",
+        "name": "Pak Car AC",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0652403,
+          33.6992476
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11065390291",
+      "properties": {
+        "@id": "node/11065390291",
+        "name": "Pirelli Boutique",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.056368,
+          33.7094083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11160751914",
+      "properties": {
+        "@id": "node/11160751914",
+        "addr:city": "اسلام آباد",
+        "addr:housenumber": "13 Street 69",
+        "addr:street": "Ataturk Avenue, G-6/4, Islamabad",
+        "amenity": "fuel",
+        "brand": "Aramco",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "Aramco Petroleum",
+        "operator": "Aramco",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0972229,
+          33.7146018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11229654686",
+      "properties": {
+        "@id": "node/11229654686",
+        "addr:city": "Islamabad",
+        "addr:housenumber": "Al Badar، Shah Oil Center,",
+        "addr:postcode": "44000",
+        "addr:street": "Lehtrar Rd، near Mosque, Tarlai Kalan,",
+        "name": "Shah Oil Center",
+        "phone": "03001910098",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1406961,
+          33.6363643
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12189816994",
+      "properties": {
+        "@id": "node/12189816994",
+        "check_date": "2024-09-21",
+        "name": "Lodhi Autos",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1198125,
+          33.603211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12752356801",
+      "properties": {
+        "@id": "node/12752356801",
+        "addr:postcode": "46000",
+        "addr:street": "Khanna Road",
+        "amenity": "fuel",
+        "name": "Shell Khanna Petrol Pump Khanna Rd",
+        "opening_hours": "24/7",
+        "operator": "Shell",
+        "phone": "(051) 4471999"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1094665,
+          33.6291266
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12752364401",
+      "properties": {
+        "@id": "node/12752364401",
+        "addr:street": "Khanna Road",
+        "amenity": "fuel",
+        "name": "Vital Petrol Pump"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1100114,
+          33.6291761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12752364402",
+      "properties": {
+        "@id": "node/12752364402",
+        "addr:street": "Khanna Road",
+        "amenity": "fuel",
+        "name": "Vital Petrol Pump",
+        "opening_hours": "24/7",
+        "operator": "Vital"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1100114,
+          33.6291761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12754333101",
+      "properties": {
+        "@id": "node/12754333101",
+        "amenity": "fuel",
+        "name": "TM CNG",
+        "opening_hours": "24/7"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1132836,
+          33.6327198
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12772052476",
+      "properties": {
+        "@id": "node/12772052476",
+        "addr:city": "Islamabad",
+        "addr:postcode": "46000",
+        "addr:street": "Tipu Sultan Road, I-8 Markaz",
+        "amenity": "fuel",
+        "brand": "شیل",
+        "brand:ar": "شل",
+        "brand:en": "Shell",
+        "brand:fa": "شل",
+        "brand:ur": "شیل",
+        "brand:wikidata": "Q110716465",
+        "fuel:diesel": "yes",
+        "fuel:octane_92": "yes",
+        "fuel:octane_95": "yes",
+        "name": "SHELL",
+        "name:ar": "شل",
+        "name:en": "Shell",
+        "name:fa": "شل",
+        "name:ur": "شل"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0726515,
+          33.6667028
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13359184701",
+      "properties": {
+        "@id": "node/13359184701",
+        "amenity": "fuel",
+        "brand": "شیل",
+        "brand:ar": "شل",
+        "brand:en": "Shell",
+        "brand:fa": "شل",
+        "brand:ur": "شیل",
+        "brand:wikidata": "Q110716465",
+        "check_date": "2025-12-07",
+        "name": "شیل",
+        "name:ar": "شل",
+        "name:en": "Shell",
+        "name:fa": "شل",
+        "name:ur": "شیل"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1390589,
+          33.5986075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13359190442",
+      "properties": {
+        "@id": "node/13359190442",
+        "amenity": "fuel",
+        "check_date": "2025-12-07",
+        "name": "Attock"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1402283,
+          33.5971735
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14172668426",
+      "properties": {
+        "@id": "node/14172668426",
+        "repair": "tyres",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0830108,
+          33.6625499
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14172668428",
+      "properties": {
+        "@id": "node/14172668428",
+        "repair": "tyres",
+        "shop": "car_repair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.0823545,
+          33.6614761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14308381490",
+      "properties": {
+        "@id": "node/14308381490",
+        "amenity": "fuel",
+        "check_date": "2026-10-22",
+        "name": "ARAMCO"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1107957,
+          33.5358257
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14315479023",
+      "properties": {
+        "@id": "node/14315479023",
+        "amenity": "fuel",
+        "check_date": "2026-10-24",
+        "name": "Saudi Aramco"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.109255,
+          33.5390537
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14315479026",
+      "properties": {
+        "@id": "node/14315479026",
+        "amenity": "car_wash",
+        "check_date": "2026-10-24",
+        "name": "Aramco Car Wash"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.109387,
+          33.538911
+        ]
+      }
+    }
+  ]
+}

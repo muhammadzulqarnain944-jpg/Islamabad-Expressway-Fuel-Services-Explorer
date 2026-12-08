@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101b2d">
+
+    <title>Islamabad Fuel Services Explorer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="brand">
+                <div class="brand-icon">⛽</div>
+                <div>
+                    <h1>Fuel<span>Explorer</span></h1>
+                    <p>ISLAMABAD • WEB GIS</p>
+                </div>
+            </div>
+
+            <div class="sidebar-intro">
+                <span class="eyebrow">LOCATION INTELLIGENCE</span>
+                <h2>Expressway<br>Fuel Services</h2>
+                <p>
+                    Explore petrol stations and automotive services
+                    along Islamabad Expressway.
+                </p>
+            </div>
+
+            <!-- STATISTICS -->
+            <div class="stats-grid">
+
+                <div class="stat-card total-card">
+                    <div class="stat-top">
+                        <span>Total facilities</span>
+                        <span class="stat-icon">◈</span>
+                    </div>
+                    <h3 id="totalFacilities">--</h3>
+                    <p>Within 500 m corridor</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Petrol stations</span>
+                        <span class="stat-icon">⛽</span>
+                    </div>
+                    <h3 id="fuelStations">--</h3>
+                    <p>Fuel services</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Repair shops</span>
+                        <span class="stat-icon">🔧</span>
+                    </div>
+                    <h3 id="repairShops">--</h3>
+                    <p>Vehicle maintenance</p>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Tyre shops</span>
+                        <span class="stat-icon">◉</span>
+                    </div>
+                    <h3 id="tyreShops">--</h3>
+                    <p>Tyre services</p>
+                </div>
+
+            </div>
+
+            <!-- SEARCH -->
+            <div class="sidebar-section">
+                <div class="section-heading">
+                    <h3>Find a facility</h3>
+                    <span class="section-number">01</span>
+                </div>
+
+                <div class="search-box">
+                    <span class="search-icon">⌕</span>
+                    <input type="text" id="searchInput" placeholder="Search name, brand or operator...">
+                    <button id="clearSearch" title="Clear search">×</button>
+                </div>
+            </div>
+
+            <!-- FILTERS -->
+            <div class="sidebar-section filter-section">
+                <div class="section-heading">
+                    <h3>Service categories</h3>
+                    <span class="section-number">02</span>
+                </div>
+
+                <label class="filter-option">
+                    <span class="filter-left">
+                        <span class="category-dot fuel-dot"></span>
+                        Petrol stations
+                    </span>
+                    <input type="checkbox" class="category-filter" value="fuel" checked>
+                </label>
+
+                <label class="filter-option">
+                    <span class="filter-left">
+                        <span class="category-dot repair-dot"></span>
+                        Car repair shops
+                    </span>
+                    <input type="checkbox" class="category-filter" value="car_repair" checked>
+                </label>
+
+                <label class="filter-option">
+                    <span class="filter-left">
+                        <span class="category-dot wash-dot"></span>
+                        Car wash
+                    </span>
+                    <input type="checkbox" class="category-filter" value="car_wash" checked>
+                </label>
+
+                <label class="filter-option">
+                    <span class="filter-left">
+                        <span class="category-dot tyre-dot"></span>
+                        Tyre shops
+                    </span>
+                    <input type="checkbox" class="category-filter" value="tyres" checked>
+                </label>
+
+                <button class="reset-filter" id="resetFilters">
+                    Reset all filters
+                </button>
+            </div>
+
+            <!-- STUDY AREA INFO -->
+            <div class="study-card">
+                <div class="study-card-icon">📍</div>
+                <div>
+                    <h4>Study area</h4>
+                    <p>Islamabad Expressway</p>
+                    <span>Zero Point to T-Chowk</span>
+                </div>
+            </div>
+
+            <div class="sidebar-footer">
+                <span class="status-dot"></span>
+                <span>GIS Database Connected</span>
+                <span class="footer-version">WEB GIS</span>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <!-- TOP HEADER -->
+            <header class="top-header">
+
+                <div class="page-heading">
+                    <span class="eyebrow">GEOSPATIAL DASHBOARD</span>
+                    <h2>Fuel Services <span>Explorer</span></h2>
+                    <p>Explore service locations along Islamabad Expressway</p>
+                </div>
+
+                <div class="header-actions">
+
+                    <div class="live-status">
+                        <span class="status-dot"></span>
+                        Live database
+                    </div>
+
+                    <button class="header-button" id="refreshData">
+                        ↻ <span>Refresh data</span>
+                    </button>
+
+                </div>
+
+            </header>
+
+
+            <!-- MAP TOOLBAR -->
+            <section class="map-toolbar">
+
+                <div class="map-title">
+                    <span class="map-title-icon">⌖</span>
+                    <div>
+                        <h3>Interactive location map</h3>
+                        <p>Islamabad Expressway · 500 m study corridor</p>
+                    </div>
+                </div>
+
+                <button class="reset-map-button" id="resetView">
+                    ⌖ Reset map view
+                </button>
+
+            </section>
+
+
+            <!-- MAP -->
+            <section class="map-section">
+
+                <div id="map" class="map-container"></div>
+
+                <div class="map-floating-label">
+                    <span class="map-live-dot"></span>
+                    FACILITY LOCATION MAP
+                </div>
+
+                <div class="map-legend">
+                    <h4>MAP LEGEND</h4>
+
+                    <div>
+                        <span class="legend-dot fuel-dot"></span>
+                        Petrol station
+                    </div>
+
+                    <div>
+                        <span class="legend-dot repair-dot"></span>
+                        Car repair
+                    </div>
+
+                    <div>
+                        <span class="legend-dot wash-dot"></span>
+                        Car wash
+                    </div>
+
+                    <div>
+                        <span class="legend-dot tyre-dot"></span>
+                        Tyre shop
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- BOTTOM INFORMATION PANEL -->
+            <section class="bottom-panel">
+
+                <div class="bottom-panel-heading">
+                    <div>
+                        <span class="eyebrow">LOCATION DETAILS</span>
+                        <h3>Facility information</h3>
+                    </div>
+
+                    <div class="visible-count">
+                        <span id="visibleCount">0</span> facilities displayed
+                    </div>
+                </div>
+
+                <div id="facilityDetails" class="facility-details">
+
+                    <div class="empty-details">
+                        <div class="empty-icon">⌖</div>
+                        <h4>Select a map location</h4>
+                        <p>
+                            Click any facility marker on the map to
+                            view its information here.
+                        </p>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- FOOTER -->
+            <footer class="main-footer">
+                <span>Islamabad Expressway Fuel Services Explorer</span>
+                <span>Developed using PostgreSQL · PostGIS · OpenLayers</span>
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <script type="module" src="/main.js"></script>
+
+</body>
+
+</html>

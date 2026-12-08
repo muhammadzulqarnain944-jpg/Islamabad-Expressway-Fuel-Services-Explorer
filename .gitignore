@@ -1,0 +1,21 @@
+
+# Node.js dependencies
+node_modules/
+
+# Environment variables and passwords
+.env
+.env.*
+
+# Allow example environment configuration
+!.env.example
+
+# Build files
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Operating system files
+.DS_Store
+Thumbs.db
